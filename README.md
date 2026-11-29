@@ -132,10 +132,10 @@ Reusable login & registration boilerplate using JWT, Express and MongoDB — dro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=wasaya33&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=6366F1&icon_color=6366F1" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wasaya33&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=6366F1" />
+<img src="./assets/stats.svg" alt="Allah Wasaya's GitHub stats: stars, commits, pull requests, issues and grade" width="415" />
+<img src="./assets/languages.svg" alt="Allah Wasaya's most used languages" width="415" />
 
-<img src="https://streak-stats.demolab.com?user=wasaya33&theme=radical&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&timezone=Asia%2FKarachi" />
+<img src="./assets/streak.svg" alt="Allah Wasaya's total contributions, current streak and longest streak" width="560" />
 
 <img src="./assets/contribution-graph.svg" alt="Allah Wasaya's GitHub contribution graph: weekly totals for the last year" width="100%" />
 
