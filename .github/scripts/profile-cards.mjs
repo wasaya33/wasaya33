@@ -1,6 +1,7 @@
-// Draws the stats, languages and streak cards in assets/ from GitHub data.
-// All three are built before any file is written, so a failed run leaves the
-// last good images in place. Only public repos, pull requests and issues count.
+// Draws the stats, languages and streak cards and the followers badge in
+// assets/ from GitHub data. All of them are built before any file is written,
+// so a failed run leaves the last good images in place. Only public repos,
+// pull requests and issues count.
 import { mkdir, writeFile } from "node:fs/promises";
 import { colors as c, fmt, font, github, isCount, login, plural } from "./shared.mjs";
 
@@ -322,6 +323,29 @@ function streakCard({ total, first, current, longest, thisYear }) {
   });
 }
 
+// Sits beside badge-open-to.svg, so it uses the same size, font and colors.
+function followersBadge(count) {
+  const value = fmt(count);
+  const labelWidth = 61;
+  // In 11px Verdana, digits are 7px wide and commas are 4px.
+  const textWidth = [...value].reduce((sum, ch) => sum + (ch === "," ? 4 : 7), 0);
+  const valueWidth = textWidth + 10;
+  const width = labelWidth + valueWidth;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="20" viewBox="0 0 ${width} 20" role="img" aria-labelledby="title">
+<title id="title">Followers: ${value}</title>
+<g shape-rendering="crispEdges">
+<rect width="${labelWidth}" height="20" fill="#1a1b27"/>
+<rect x="${labelWidth}" width="${valueWidth}" height="20" fill="${c.series}"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-rendering="geometricPrecision">
+<text x="31.5" y="14" textLength="51">Followers</text>
+<text x="${n(labelWidth + valueWidth / 2 - 1)}" y="14" textLength="${textWidth}">${value}</text>
+</g>
+</svg>
+`;
+}
+
 // ---------- Run ----------
 
 const profile = await fetchProfile();
@@ -329,14 +353,16 @@ const repos = await fetchRepos();
 const calendar = await fetchDays(profile.firstYear);
 
 const stars = repos.reduce((sum, repo) => sum + repo.stargazerCount, 0);
-const cards = {
+const images = {
   "assets/stats.svg": statsCard({ ...profile, stars }),
   "assets/languages.svg": languagesCard(topLanguages(repos)),
   "assets/streak.svg": streakCard(streaks(calendar)),
+  "assets/badge-followers.svg": followersBadge(profile.followers),
 };
 
 await mkdir("assets", { recursive: true });
-for (const [path, svg] of Object.entries(cards)) {
+for (const [path, svg] of Object.entries(images)) {
   await writeFile(path, svg);
-  console.log(`Wrote ${path}: ${svg.match(/<desc[^>]*>([^<]*)/)[1]}`);
+  const summary = svg.match(/<desc[^>]*>([^<]*)/) ?? svg.match(/<title[^>]*>([^<]*)/);
+  console.log(`Wrote ${path}: ${summary[1]}`);
 }
