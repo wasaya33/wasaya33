@@ -1,30 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="415" height="208" viewBox="0 0 415 208" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="308" viewBox="0 0 412 308" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats</title>
-<desc id="desc">Stars earned: 0. Commits (last year): 186. Pull requests: 3. Issues: 0. Contributed to (last year): 0. Grade: C.</desc>
+<desc id="desc">Stars earned: 0. Commits (last year): 188. Pull requests: 3. Issues: 0. Contributed to (last year): 0. Grade: C.</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #e6edf3; }
-.heading { font-size: 18px; font-weight: 600; }
-.muted { fill: #9198a1; }
-.small { font-size: 12px; fill: #9198a1; }
-.value { font-weight: 600; }
-.grade { font-size: 26px; font-weight: 600; }
-.figure { font-size: 34px; font-weight: 600; }
-.unit { font-size: 16px; font-weight: 400; fill: #9198a1; }
+text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
+.heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.muted { fill: #A9A6C8; }
+.sub { font-size: 12px; fill: #A9A6C8; }
+.small { font-size: 11px; fill: #A9A6C8; }
+.strong { font-weight: 600; }
+.figure { font-weight: 700; letter-spacing: -0.03em; }
+.accent { fill: url(#accent); }
+.pulse { opacity: 0.35; }
+@media (prefers-reduced-motion: no-preference) {
+  .pulse { animation: pulse 3s ease-in-out infinite; }
+}
+@keyframes pulse { 50% { opacity: 0.08; } }
 </style>
-<rect width="415" height="208" rx="6" fill="#0d1117"/>
-<text x="24" y="36" class="heading">GitHub stats</text>
-<text x="24" y="74" class="muted">Stars earned</text>
-<text x="264" y="74" text-anchor="end" class="value">0</text>
-<text x="24" y="102" class="muted">Commits (last year)</text>
-<text x="264" y="102" text-anchor="end" class="value">186</text>
-<text x="24" y="130" class="muted">Pull requests</text>
-<text x="264" y="130" text-anchor="end" class="value">3</text>
-<text x="24" y="158" class="muted">Issues</text>
-<text x="264" y="158" text-anchor="end" class="value">0</text>
-<text x="24" y="186" class="muted">Contributed to (last year)</text>
-<text x="264" y="186" text-anchor="end" class="value">0</text>
-<circle cx="338" cy="112" r="38" fill="none" stroke="#6366F1" stroke-width="6" stroke-opacity="0.2"/>
-<circle cx="338" cy="112" r="38" fill="none" stroke="#6366F1" stroke-width="6" stroke-linecap="round" stroke-dasharray="27.9 238.8" transform="rotate(-90 338 112)"/>
-<text x="338" y="121" text-anchor="middle" class="grade">C</text>
-<text x="338" y="178" text-anchor="middle" class="small">Grade</text>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141126"/><stop offset="0.45" stop-color="#0C0B18"/><stop offset="1" stop-color="#080811"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A78BFA" stop-opacity="0.8"/><stop offset="0.4" stop-color="#6366F1" stop-opacity="0.22"/><stop offset="0.7" stop-color="#6366F1" stop-opacity="0.18"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0.65"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#C084FC"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="282.8" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset="0.4" stop-color="#E9D5FF" stop-opacity="0.75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="violetAura"><stop stop-color="#7C3AED" stop-opacity="0.32"/><stop offset="0.5" stop-color="#7C3AED" stop-opacity="0.1"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<radialGradient id="blueAura"><stop stop-color="#2563EB" stop-opacity="0.27"/><stop offset="0.5" stop-color="#2563EB" stop-opacity="0.09"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.8" fill="#C4B5FD" fill-opacity="0.16"/></pattern>
+<linearGradient id="dotFade" x1="1" y1="0" x2="0.35" y2="1"><stop stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="dotMask"><rect width="404" height="298" fill="url(#dotFade)"/></mask>
+<clipPath id="clip"><rect width="404" height="298" rx="18"/></clipPath>
+<filter id="glow" filterUnits="userSpaceOnUse" x="-40" y="-40" width="484" height="378"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="bloom" filterUnits="userSpaceOnUse" x="-60" y="-60" width="524" height="418"><feGaussianBlur stdDeviation="14"/></filter>
+<style>.hero { font-size: 58px; } .count { font-size: 17px; letter-spacing: -0.01em; } .grade { font-size: 32px; }</style>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="404" height="298" fill="url(#surface)"/>
+<ellipse cx="32.3" cy="0" rx="303" ry="283.1" fill="url(#violetAura)"/>
+<ellipse cx="404" cy="298" rx="303" ry="283.1" fill="url(#blueAura)"/>
+<rect width="404" height="298" fill="url(#dots)" mask="url(#dotMask)"/>
+</g>
+<rect x="0.5" y="0.5" width="403" height="297" rx="17.5" fill="none" stroke="url(#edge)"/>
+<path d="M24 0.5H282.8" stroke="url(#shine)"/>
+<rect x="20" y="18" width="36" height="36" rx="11" fill="url(#accent)" fill-opacity="0.16"/>
+<rect x="20.5" y="18.5" width="35" height="35" rx="10.5" fill="none" stroke="url(#accent)" stroke-opacity="0.5"/>
+<g transform="translate(28.5 26.5) scale(0.7916666666666666)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-8M12 20V4M19 20v-5"/></g>
+<text x="68" y="33" class="heading">GitHub stats</text>
+<text x="68" y="51" class="sub">@wasaya33</text>
+<text x="20" y="126" class="figure hero accent" filter="url(#glow)" opacity="0.55" aria-hidden="true">188</text>
+<text x="20" y="126" class="figure hero accent">188</text>
+<text x="21" y="151" class="muted">Commits in the last year</text>
+<circle cx="318" cy="112" r="56" fill="none" stroke="#C4B5FD" stroke-opacity="0.3" stroke-dasharray="1 6.33"/>
+<circle cx="318" cy="112" r="45" fill="none" stroke="#8B5CF6" stroke-opacity="0.18" stroke-width="9"/>
+<g filter="url(#glow)" opacity="0.85"><circle cx="318" cy="112" r="45" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-dasharray="33.2 282.7" transform="rotate(-90 318 112)"/></g>
+<circle cx="318" cy="112" r="45" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-dasharray="33.2 282.7" transform="rotate(-90 318 112)"/>
+<text x="318" y="119" text-anchor="middle" class="figure grade">C</text>
+<text x="318" y="136" text-anchor="middle" class="small">Grade</text>
+<rect x="20" y="178" width="177" height="46" rx="12" fill="#C4B5FD" fill-opacity="0.06"/>
+<rect x="20.5" y="178.5" width="176" height="45" rx="11.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.14"/>
+<g transform="translate(32 192) scale(0.75)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></g>
+<text x="62" y="199" class="figure count">0</text>
+<text x="62" y="215" class="small">Stars earned</text>
+<rect x="207" y="178" width="177" height="46" rx="12" fill="#C4B5FD" fill-opacity="0.06"/>
+<rect x="207.5" y="178.5" width="176" height="45" rx="11.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.14"/>
+<g transform="translate(219 192) scale(0.75)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V10a3 3 0 0 0-3-3h-3M14.5 4.5L12 7l2.5 2.5"/></g>
+<text x="249" y="199" class="figure count">3</text>
+<text x="249" y="215" class="small">Pull requests</text>
+<rect x="20" y="234" width="177" height="46" rx="12" fill="#C4B5FD" fill-opacity="0.06"/>
+<rect x="20.5" y="234.5" width="176" height="45" rx="11.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.14"/>
+<g transform="translate(32 248) scale(0.75)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path stroke-width="3.5" d="M12 12h.01"/></g>
+<text x="62" y="255" class="figure count">0</text>
+<text x="62" y="271" class="small">Issues</text>
+<rect x="207" y="234" width="177" height="46" rx="12" fill="#C4B5FD" fill-opacity="0.06"/>
+<rect x="207.5" y="234.5" width="176" height="45" rx="11.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.14"/>
+<g transform="translate(219 248) scale(0.75)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V9a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-.5M12 12v3.5"/></g>
+<text x="249" y="255" class="figure count">0</text>
+<text x="249" y="271" class="small">Contributed to (1 yr)</text>
 </svg>
