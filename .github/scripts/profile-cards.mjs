@@ -1,9 +1,11 @@
 // Draws the stats, languages and streak cards and the followers badge in
-// assets/ from GitHub data. All of them are built before any file is written,
+// assets/ from GitHub data. Each card also has a compact version for small
+// screens. All of them are built before any file is written,
 // so a failed run leaves the last good images in place. Only public repos,
 // pull requests and issues count.
 import { mkdir, writeFile } from "node:fs/promises";
-import { colors as c, fmt, font, github, isCount, login, plural } from "./shared.mjs";
+import { fmt, github, isCount, login, plural } from "./shared.mjs";
+import { card, cardWidth, esc, icon, n, palette, ring, views } from "./theme.mjs";
 
 const TIME_ZONE = process.env.TIME_ZONE || "UTC";
 const MAX_LANGUAGES = 6;
@@ -189,32 +191,9 @@ function streaks({ days, today }) {
 
 // ---------- Drawing ----------
 
-const n = (v) => Number(v.toFixed(1));
-const esc = (s) =>
-  s.replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
-
-function card({ width, height, heading, desc, body }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">
-<title id="title">${esc(heading)}</title>
-<desc id="desc">${esc(desc)}</desc>
-<style>
-text { font-family: ${font}; font-size: 14px; fill: ${c.text}; }
-.heading { font-size: 18px; font-weight: 600; }
-.muted { fill: ${c.muted}; }
-.small { font-size: 12px; fill: ${c.muted}; }
-.value { font-weight: 600; }
-.grade { font-size: 26px; font-weight: 600; }
-.figure { font-size: 34px; font-weight: 600; }
-.unit { font-size: 16px; font-weight: 400; fill: ${c.muted}; }
-</style>
-<rect width="${width}" height="${height}" rx="6" fill="${c.surface}"/>
-<text x="24" y="36" class="heading">${esc(heading)}</text>
-${body.join("\n")}
-</svg>
-`;
-}
-
-function statsCard(stats) {
+function statsCard(stats, compact) {
+  const column = "left";
+  const width = cardWidth(compact, column);
   const rows = [
     ["Stars earned", stats.stars],
     ["Commits (last year)", stats.commits],
@@ -223,64 +202,89 @@ function statsCard(stats) {
     ["Contributed to (last year)", stats.contributedTo],
   ];
   const { score, level } = grade(stats);
-  const ring = { x: 338, y: 112, r: 38 };
-  const length = 2 * Math.PI * ring.r;
-  const circle = `cx="${ring.x}" cy="${ring.y}" r="${ring.r}" fill="none" stroke="${c.series}" stroke-width="6"`;
+  const dial = { x: width - 86, y: 112 };
 
-  return card({
-    width: 415,
-    height: 208,
-    heading: "GitHub stats",
-    desc: `${rows.map(([label, value]) => `${label}: ${fmt(value)}`).join(". ")}. Grade: ${level}.`,
-    body: [
-      ...rows.flatMap(([label, value], i) => [
-        `<text x="24" y="${74 + i * 28}" class="muted">${esc(label)}</text>`,
-        `<text x="264" y="${74 + i * 28}" text-anchor="end" class="value">${fmt(value)}</text>`,
-      ]),
-      `<circle ${circle} stroke-opacity="0.2"/>`,
-      // A zero-length dash with round ends would still draw a dot.
-      ...(score > 0
-        ? [`<circle ${circle} stroke-linecap="round" stroke-dasharray="${n(score * length)} ${n(length)}" transform="rotate(-90 ${ring.x} ${ring.y})"/>`]
-        : []),
-      `<text x="${ring.x}" y="${ring.y + 9}" text-anchor="middle" class="grade">${level}</text>`,
-      `<text x="${ring.x}" y="${ring.y + 66}" text-anchor="middle" class="small">Grade</text>`,
-    ],
-  });
-}
-
-function languagesCard(languages) {
-  const bar = { x: 164, width: 160, height: 8 };
-  const percent = (share) => (share < 0.0005 ? "<0.1%" : `${(share * 100).toFixed(1)}%`);
-  const largest = Math.max(...languages.map((l) => l.share));
-
-  const body = languages.flatMap(({ name, share }, i) => {
-    const y = 74 + i * 23;
-    const top = y - 9;
-    const w = Math.max(2, n((share / largest) * bar.width));
-    const r = Math.min(4, w);
-    const label = name.length > 16 ? `${name.slice(0, 15)}…` : name;
+  const tile = { gap: 10, height: 46, top: 178 };
+  const tileWidth = (width - 40 - tile.gap) / 2;
+  const tiles = [
+    ["star", stats.stars, "Stars earned"],
+    ["pull", stats.prs, "Pull requests"],
+    ["issue", stats.issues, "Issues"],
+    ["fork", stats.contributedTo, "Contributed to (1 yr)"],
+  ].flatMap(([name, value, label], i) => {
+    const x = 20 + (i % 2) * (tileWidth + tile.gap);
+    const y = tile.top + Math.floor(i / 2) * (tile.height + tile.gap);
     return [
-      `<text x="24" y="${y}" class="muted">${esc(label)}</text>`,
-      // Square at the baseline, rounded at the data end.
-      `<path d="M${bar.x},${top}h${n(w - r)}a${r},4 0 0 1 0,${bar.height}h${n(r - w)}z" fill="${c.series}"/>`,
-      `<text x="391" y="${y}" text-anchor="end" class="value">${esc(percent(share))}</text>`,
+      `<rect x="${n(x)}" y="${y}" width="${n(tileWidth)}" height="${tile.height}" rx="12" fill="${palette.icon}" fill-opacity="0.06"/>`,
+      `<rect x="${n(x + 0.5)}" y="${y + 0.5}" width="${n(tileWidth - 1)}" height="${tile.height - 1}" rx="11.5" fill="none" stroke="${palette.icon}" stroke-opacity="0.14"/>`,
+      icon(name, x + 12, y + 14, 18),
+      `<text x="${n(x + 42)}" y="${y + 21}" class="figure count">${fmt(value)}</text>`,
+      `<text x="${n(x + 42)}" y="${y + 37}" class="small">${esc(label)}</text>`,
     ];
   });
 
   return card({
-    width: 415,
-    height: 208,
-    heading: "Most used languages",
-    desc: languages.length
-      ? `Share of code in public repositories: ${languages.map((l) => `${l.name} ${percent(l.share)}`).join(", ")}.`
-      : "No code in public repositories yet.",
-    body: body.length ? body : [`<text x="24" y="74" class="muted">No public code yet</text>`],
+    compact,
+    column,
+    height: 298,
+    iconName: "chart",
+    heading: "GitHub stats",
+    sub: `@${login}`,
+    desc: `${rows.map(([label, value]) => `${label}: ${fmt(value)}`).join(". ")}. Grade: ${level}.`,
+    defs: [
+      `<style>.hero { font-size: 58px; } .count { font-size: 17px; letter-spacing: -0.01em; } .grade { font-size: 32px; }</style>`,
+    ],
+    body: [
+      `<text x="20" y="126" class="figure hero accent" filter="url(#glow)" opacity="0.55" aria-hidden="true">${fmt(stats.commits)}</text>`,
+      `<text x="20" y="126" class="figure hero accent">${fmt(stats.commits)}</text>`,
+      `<text x="21" y="151" class="muted">Commits in the last year</text>`,
+      `<circle cx="${dial.x}" cy="${dial.y}" r="56" fill="none" stroke="${palette.icon}" stroke-opacity="0.3" stroke-dasharray="1 6.33"/>`,
+      ...ring({ ...dial, r: 45, width: 9, value: score }),
+      `<text x="${dial.x}" y="${dial.y + 7}" text-anchor="middle" class="figure grade">${level}</text>`,
+      `<text x="${dial.x}" y="${dial.y + 24}" text-anchor="middle" class="small">Grade</text>`,
+      ...tiles,
+    ],
   });
 }
 
-function streakCard({ total, first, current, longest, thisYear }) {
-  const width = 560;
-  const height = 176;
+function languagesCard(languages, compact) {
+  const column = "right";
+  const track = { x: 20, width: cardWidth(compact, column) - 40, height: 8 };
+  const percent = (share) => (share < 0.0005 ? "<0.1%" : `${(share * 100).toFixed(1)}%`);
+
+  const body = languages.flatMap(({ name, share }, i) => {
+    const y = 86 + i * 35;
+    // The full track is 100%. The small minimum keeps tiny shares visible.
+    const w = Math.max(4, n(share * track.width));
+    const bar = `x="${track.x}" y="${y + 8}" height="${track.height}"`;
+    const fill = `${bar} rx="${n(Math.min(4, w / 2))}" width="${w}" fill="url(#accent)"`;
+    const label = name.length > 28 ? `${name.slice(0, 27)}…` : name;
+    return [
+      `<text x="${track.x}" y="${y}" class="strong">${esc(label)}</text>`,
+      `<text x="${track.x + track.width}" y="${y}" text-anchor="end" class="strong share">${esc(percent(share))}</text>`,
+      `<rect ${bar} rx="4" width="${track.width}" fill="${palette.icon}" fill-opacity="0.1"/>`,
+      `<rect ${fill} filter="url(#glow)" opacity="0.6"/>`,
+      `<rect ${fill}/>`,
+    ];
+  });
+
+  return card({
+    compact,
+    column,
+    height: 298,
+    iconName: "code",
+    heading: "Most used languages",
+    sub: "By code size in public repositories",
+    desc: languages.length
+      ? `Share of code in public repositories: ${languages.map((l) => `${l.name} ${percent(l.share)}`).join(", ")}.`
+      : "No code in public repositories yet.",
+    defs: [`<style>.share { font-variant-numeric: tabular-nums; }</style>`],
+    body: body.length ? body : [`<text x="20" y="92" class="muted">No public code yet</text>`],
+  });
+}
+
+function streakCard({ total, first, current, longest, thisYear }, compact) {
+  const width = cardWidth(compact);
   const day = (date, withYear) =>
     new Date(`${date}T00:00:00Z`).toLocaleDateString("en-US", {
       month: "short",
@@ -296,28 +300,59 @@ function streakCard({ total, first, current, longest, thisYear }) {
     return `${day(start, start.slice(0, 4) !== end.slice(0, 4))} – ${endText}`;
   };
   const columns = [
-    { label: "Total contributions", value: total, note: first ? `Since ${day(first, true)}` : "None yet" },
-    { label: "Current streak", value: current?.length ?? 0, unit: "day", note: current ? range(current) : "No active streak" },
-    { label: "Longest streak", value: longest?.length ?? 0, unit: "day", note: range(longest) },
+    { iconName: "sparkle", label: "Total contributions", value: total, note: first ? `Since ${day(first, true)}` : "None yet" },
+    { iconName: "flame", label: "Current streak", value: current?.length ?? 0, unit: "day", note: current ? range(current) : "No active streak", featured: true },
+    { iconName: "trophy", label: "Longest streak", value: longest?.length ?? 0, unit: "day", note: range(longest) },
   ];
-  const columnWidth = width / columns.length;
+
+  // Side by side on desktop, stacked on small screens.
+  const top = 74;
+  const block = compact ? { width, height: 96 } : { width: width / columns.length, height: 112 };
+  const featuredX = n((compact ? 0 : block.width) + 98);
+  const height = top + block.height * (compact ? columns.length : 1) + (compact ? 6 : 10);
 
   return card({
-    width,
+    compact,
     height,
+    iconName: "calendar",
     heading: "Contribution streak",
+    sub: "Days in a row with a contribution",
     desc: columns
       .map((col) => `${col.label}: ${col.unit ? plural(col.value, col.unit) : fmt(col.value)} (${col.note})`)
       .join(". ") + ".",
-    body: columns.flatMap(({ label, value, unit, note }, i) => {
-      const x = n(columnWidth * (i + 0.5));
-      const unitText = unit ? ` <tspan class="unit">${value === 1 ? unit : `${unit}s`}</tspan>` : "";
-      const divider = n(columnWidth * i);
+    defs: [
+      `<linearGradient id="dividerV" gradientUnits="userSpaceOnUse" x1="0" y1="${top}" x2="0" y2="${height - 10}"><stop stop-color="${palette.icon}" stop-opacity="0"/><stop offset="0.5" stop-color="${palette.icon}" stop-opacity="0.5"/><stop offset="1" stop-color="${palette.icon}" stop-opacity="0"/></linearGradient>`,
+      `<linearGradient id="dividerH" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="${width - 20}" y2="0"><stop stop-color="${palette.icon}" stop-opacity="0"/><stop offset="0.5" stop-color="${palette.icon}" stop-opacity="0.5"/><stop offset="1" stop-color="${palette.icon}" stop-opacity="0"/></linearGradient>`,
+      // Sized to the digits, so the word "days" doesn't use up the gradient.
+      `<linearGradient id="featured" gradientUnits="userSpaceOnUse" x1="${featuredX}" y1="0" x2="${featuredX + 25 * fmt(current?.length ?? 0).length}" y2="0"><stop stop-color="${palette.purple}"/><stop offset="0.5" stop-color="${palette.indigo}"/><stop offset="1" stop-color="${palette.blue}"/></linearGradient>`,
+      `<style>.days { font-size: 44px; } .featured { fill: url(#featured); } .unit { font-size: 15px; font-weight: 500; letter-spacing: 0; fill: ${palette.muted}; } .label { font-size: 14px; }</style>`,
+    ],
+    body: columns.flatMap(({ iconName, label, value, unit, note, featured }, i) => {
+      const x = compact ? 0 : block.width * i;
+      const y = compact ? top + block.height * i : top;
+      const badge = { x: x + 52, y: y + 50, r: 30 };
+      const textX = n(x + 98);
+      const unitText = unit ? `<tspan dx="7" class="unit">${value === 1 ? unit : `${unit}s`}</tspan>` : "";
+      const divider = compact
+        ? `<path d="M20 ${y}H${width - 20}" stroke="url(#dividerH)"/>`
+        : `<path d="M${n(x)} ${top}V${height - 10}" stroke="url(#dividerV)"/>`;
+
       return [
-        ...(i > 0 ? [`<line x1="${divider}" x2="${divider}" y1="66" y2="${height - 24}" stroke="${c.grid}"/>`] : []),
-        `<text x="${x}" y="98" text-anchor="middle" class="figure">${fmt(value)}${unitText}</text>`,
-        `<text x="${x}" y="125" text-anchor="middle">${label}</text>`,
-        `<text x="${x}" y="146" text-anchor="middle" class="small">${esc(note)}</text>`,
+        ...(featured
+          ? [`<ellipse cx="${n(x + block.width / 2)}" cy="${n(y + block.height / 2)}" rx="${n(block.width / 2)}" ry="${n(block.height * 0.62)}" fill="url(#violetAura)"/>`]
+          : []),
+        ...(i > 0 ? [divider] : []),
+        `<circle cx="${n(badge.x)}" cy="${badge.y}" r="${badge.r}" fill="${palette.violet}" fill-opacity="${featured ? 0.22 : 0.1}"/>`,
+        ...(featured
+          ? ring({ ...badge, width: 3, value: 1 })
+          : [`<circle cx="${n(badge.x)}" cy="${badge.y}" r="${badge.r - 0.5}" fill="none" stroke="${palette.icon}" stroke-opacity="0.25"/>`]),
+        icon(iconName, badge.x - 13, badge.y - 13, 26),
+        ...(featured
+          ? [`<text x="${textX}" y="${y + 46}" class="figure days featured" filter="url(#glow)" opacity="0.6" aria-hidden="true">${fmt(value)}</text>`]
+          : []),
+        `<text x="${textX}" y="${y + 46}" class="figure days${featured ? " featured" : ""}">${fmt(value)}${unitText}</text>`,
+        `<text x="${textX}" y="${y + 69}" class="strong label">${label}</text>`,
+        `<text x="${textX}" y="${y + 87}" class="sub">${esc(note)}</text>`,
       ];
     }),
   });
@@ -336,7 +371,7 @@ function followersBadge(count) {
 <title id="title">Followers: ${value}</title>
 <g shape-rendering="crispEdges">
 <rect width="${labelWidth}" height="20" fill="#1a1b27"/>
-<rect x="${labelWidth}" width="${valueWidth}" height="20" fill="${c.series}"/>
+<rect x="${labelWidth}" width="${valueWidth}" height="20" fill="#6366F1"/>
 </g>
 <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-rendering="geometricPrecision">
 <text x="31.5" y="14" textLength="51">Followers</text>
@@ -353,12 +388,14 @@ const repos = await fetchRepos();
 const calendar = await fetchDays(profile.firstYear);
 
 const stars = repos.reduce((sum, repo) => sum + repo.stargazerCount, 0);
-const images = {
-  "assets/stats.svg": statsCard({ ...profile, stars }),
-  "assets/languages.svg": languagesCard(topLanguages(repos)),
-  "assets/streak.svg": streakCard(streaks(calendar)),
-  "assets/badge-followers.svg": followersBadge(profile.followers),
-};
+const languages = topLanguages(repos);
+const streak = streaks(calendar);
+const images = { "assets/badge-followers.svg": followersBadge(profile.followers) };
+for (const { compact, suffix } of views) {
+  images[`assets/stats${suffix}.svg`] = statsCard({ ...profile, stars }, compact);
+  images[`assets/languages${suffix}.svg`] = languagesCard(languages, compact);
+  images[`assets/streak${suffix}.svg`] = streakCard(streak, compact);
+}
 
 await mkdir("assets", { recursive: true });
 for (const [path, svg] of Object.entries(images)) {

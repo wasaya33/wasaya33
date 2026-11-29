@@ -6,16 +6,6 @@ if (!GITHUB_TOKEN || !GRAPH_USER) {
 
 export const login = GRAPH_USER;
 
-export const colors = {
-  surface: "#0d1117",
-  grid: "#21262d",
-  text: "#e6edf3",
-  muted: "#9198a1",
-  series: "#6366F1",
-};
-
-export const font = `-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif`;
-
 export const fmt = (v) => v.toLocaleString("en-US");
 export const plural = (v, noun) => `${fmt(v)} ${noun}${v === 1 ? "" : "s"}`;
 export const isCount = (v) => Number.isInteger(v) && v >= 0;
