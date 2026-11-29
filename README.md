@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Allah+Wasaya;Full+Stack+MERN+Developer;Building+Scalable+Web+Apps;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="./assets/header.svg" alt="Hi, I'm Allah Wasaya. Full Stack MERN Developer. Building Scalable Web Apps. Open to Work." />
 
 <p>
-  <img src="https://img.shields.io/github/followers/wasaya33?label=Followers&style=flat-square&color=6366F1&labelColor=1a1b27" />
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%7C%20Full--Time%20%7C%20Remote-6366F1?style=flat-square&labelColor=1a1b27" />
+  <img src="./assets/badge-followers.svg" alt="GitHub followers" />
+  <img src="./assets/badge-open-to.svg" alt="Open to freelance, full-time and remote work" />
   <img src="https://komarev.com/ghpvc/?username=wasaya33&style=flat-square&color=6366F1&label=Profile+Views" />
 </p>
 
 <p>
   <a href="https://www.linkedin.com/in/allah-wasaya-173aa5278/">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYzNjZGMSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjggMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyOHptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" />
+    <img src="./assets/badge-linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:awasaya058@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=6366F1" />
+    <img src="./assets/badge-email.svg" alt="Email" />
   </a>
   <a href="https://github.com/wasaya33">
-    <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=6366F1" />
+    <img src="./assets/badge-github.svg" alt="GitHub" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@ mindset: "Ideas are cheap — I like shipping the ones that actually work."
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,materialui,nodejs,express,mongodb,prisma,firebase,cpp,git,github,vscode,postman,docker,aws,vercel,netlify&theme=dark" />
+<img src="./assets/skills.svg" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Material UI, Node.js, Express, MongoDB, Prisma, Firebase, C++, Git, GitHub, VS Code, Postman, Docker, AWS, Vercel and Netlify" />
 
 </div>
 
@@ -159,13 +159,13 @@ Reusable login & registration boilerplate using JWT, Express and MongoDB — dro
 ### 📫 Let's Connect
 
 <a href="https://www.linkedin.com/in/allah-wasaya-173aa5278/">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
+  <img src="./assets/icon-linkedin.svg" alt="LinkedIn" />
 </a>
 <a href="mailto:awasaya058@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" />
+  <img src="./assets/icon-email.svg" alt="Email" />
 </a>
 <a href="https://github.com/wasaya33">
-  <img src="https://skillicons.dev/icons?i=github" />
+  <img src="./assets/icon-github.svg" alt="GitHub" />
 </a>
 
 <br><br>
