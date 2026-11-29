@@ -137,7 +137,7 @@ Reusable login & registration boilerplate using JWT, Express and MongoDB — dro
 
 <img src="https://streak-stats.demolab.com?user=wasaya33&theme=radical&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&timezone=Asia%2FKarachi" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wasaya33&theme=radical" alt="Allah Wasaya's GitHub contribution graph" width="100%" />
+<img src="./assets/contribution-graph.svg" alt="Allah Wasaya's GitHub contribution graph: weekly totals for the last year" width="100%" />
 
 </div>
 
