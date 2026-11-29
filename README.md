@@ -132,12 +132,9 @@ Reusable login & registration boilerplate using JWT, Express and MongoDB — dro
 
 <div align="center">
 
-<img src="./assets/stats.svg" alt="Allah Wasaya's GitHub stats: stars, commits, pull requests, issues and grade" width="415" />
-<img src="./assets/languages.svg" alt="Allah Wasaya's most used languages" width="415" />
-
-<img src="./assets/streak.svg" alt="Allah Wasaya's total contributions, current streak and longest streak" width="560" />
-
-<img src="./assets/contribution-graph.svg" alt="Allah Wasaya's GitHub contribution graph: weekly totals for the last year" width="100%" />
+<picture><source media="(max-width: 1279px)" srcset="./assets/stats-compact.svg"><img src="./assets/stats.svg" alt="Allah Wasaya's GitHub stats: stars, commits, pull requests, issues and grade"></picture><picture><source media="(max-width: 1279px)" srcset="./assets/languages-compact.svg"><img src="./assets/languages.svg" alt="Allah Wasaya's most used languages"></picture>
+<picture><source media="(max-width: 1279px)" srcset="./assets/streak-compact.svg"><img src="./assets/streak.svg" alt="Allah Wasaya's total contributions, current streak and longest streak"></picture>
+<picture><source media="(max-width: 1279px)" srcset="./assets/contribution-graph-compact.svg"><img src="./assets/contribution-graph.svg" alt="Allah Wasaya's GitHub contribution graph: weekly totals for the last year"></picture>
 
 </div>
 
