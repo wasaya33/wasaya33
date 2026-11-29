@@ -1,4 +1,4 @@
-name: Update contribution graph
+name: Update profile cards
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   push:
     branches: [main]
     paths:
-      - .github/scripts/contribution-graph.mjs
+      - .github/scripts/**
       - .github/workflows/contribution-graph.yml
 
 permissions:
@@ -21,25 +21,36 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GRAPH_USER: ${{ github.repository_owner }}
+      TIME_ZONE: Asia/Karachi
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
 
-      - name: Draw the graph
+      - name: Draw the contribution graph
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          GRAPH_USER: ${{ github.repository_owner }}
         run: node .github/scripts/contribution-graph.mjs
 
-      - name: Commit the graph if it changed
+      # The steps below still run if one before them fails, so working images
+      # are saved. The run is still marked as failed.
+      - name: Draw the stats, languages and streak cards
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .github/scripts/profile-cards.mjs
+
+      - name: Commit any images that changed
+        if: ${{ !cancelled() }}
         run: |
-          git add assets/contribution-graph.svg
+          git add assets
           if git diff --cached --quiet; then
-            echo "Graph is already up to date"
+            echo "Images are already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update contribution graph"
+          git commit -m "chore: update profile cards"
           git push

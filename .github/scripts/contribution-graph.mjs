@@ -1,49 +1,29 @@
 // Draws assets/contribution-graph.svg from GitHub's contribution calendar.
-// Uses only Node built-ins. Any bad response throws before the file is written,
-// so a failed run leaves the last good image in place.
+// Any bad response throws before the file is written, so a failed run leaves
+// the last good image in place.
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
+import { colors as c, fmt, font, github, isCount, login, plural } from "./shared.mjs";
 
 const OUT = "assets/contribution-graph.svg";
 const WEEKS = 52;
 const DAY = 86_400_000;
 
-const { GITHUB_TOKEN, GRAPH_USER } = process.env;
-if (!GITHUB_TOKEN || !GRAPH_USER) {
-  throw new Error("GITHUB_TOKEN and GRAPH_USER must be set");
-}
-
 async function fetchCalendar() {
-  const res = await fetch("https://api.github.com/graphql", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${GITHUB_TOKEN}`,
-      "Content-Type": "application/json",
-      "User-Agent": "contribution-graph",
-    },
-    body: JSON.stringify({
-      query: `query ($login: String!) {
-        user(login: $login) {
-          contributionsCollection {
-            contributionCalendar {
-              totalContributions
-              weeks { contributionDays { date contributionCount } }
-            }
+  const { user } = await github(
+    `query Calendar($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
           }
         }
-      }`,
-      variables: { login: GRAPH_USER },
-    }),
-    signal: AbortSignal.timeout(30_000),
-  });
-  if (!res.ok) throw new Error(`GitHub API returned HTTP ${res.status}`);
-
-  const body = await res.json();
-  if (body.errors?.length) {
-    throw new Error(`GitHub API error: ${body.errors.map((e) => e.message).join("; ")}`);
-  }
-  const calendar = body.data?.user?.contributionsCollection?.contributionCalendar;
-  if (!calendar) throw new Error(`No contribution calendar for ${GRAPH_USER}`);
+      }
+    }`,
+    { login },
+  );
+  const calendar = user.contributionsCollection.contributionCalendar;
 
   const days = calendar.weeks
     .flatMap((week) => week.contributionDays)
@@ -51,8 +31,8 @@ async function fetchCalendar() {
     .sort((a, b) => a.time - b.time);
 
   if (days.length < WEEKS * 7) throw new Error(`Only ${days.length} days returned`);
-  const valid = (d) => Number.isFinite(d.time) && Number.isInteger(d.count) && d.count >= 0;
-  if (!days.every(valid) || !Number.isInteger(calendar.totalContributions)) {
+  const valid = (d) => Number.isFinite(d.time) && isCount(d.count);
+  if (!days.every(valid) || !isCount(calendar.totalContributions)) {
     throw new Error("Unexpected contribution data");
   }
   return { total: calendar.totalContributions, days };
@@ -82,13 +62,6 @@ function render({ total, days }) {
   const W = 846;
   const H = 280;
   const plot = { left: 52, right: W - 60, top: 96, bottom: H - 44 };
-  const c = {
-    surface: "#0d1117",
-    grid: "#21262d",
-    text: "#e6edf3",
-    muted: "#9198a1",
-    series: "#6366F1",
-  };
 
   const peakIndex = weeks.reduce((best, w, i) => (w.count > weeks[best].count ? i : best), 0);
   const peak = weeks[peakIndex];
@@ -101,8 +74,6 @@ function render({ total, days }) {
   const n = (v) => Number(v.toFixed(1));
   const x = (t) => n(plot.left + ((t - start) / (end - start)) * (plot.right - plot.left));
   const y = (v) => n(plot.bottom - (v / yMax) * (plot.bottom - plot.top));
-  const fmt = (v) => v.toLocaleString("en-US");
-  const plural = (v) => `${fmt(v)} contribution${v === 1 ? "" : "s"}`;
 
   const grid = [];
   for (let v = 0; v <= yMax; v += step) {
@@ -144,9 +115,9 @@ function render({ total, days }) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contribution activity</title>
-<desc id="desc">${plural(total)} in the last year. The line shows 7-day totals: the peak was ${fmt(peak.count)} and the latest is ${fmt(last.count)}.</desc>
+<desc id="desc">${plural(total, "contribution")} in the last year. The line shows 7-day totals: the peak was ${fmt(peak.count)} and the latest is ${fmt(last.count)}.</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: ${c.text}; }
+text { font-family: ${font}; fill: ${c.text}; }
 .heading { font-size: 18px; font-weight: 600; }
 .sub { font-size: 14px; fill: ${c.muted}; }
 .axis { font-size: 13px; fill: ${c.muted}; font-variant-numeric: tabular-nums; }
@@ -154,7 +125,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Ar
 </style>
 <rect width="${W}" height="${H}" rx="6" fill="${c.surface}"/>
 <text x="24" y="36" class="heading">Contribution activity</text>
-<text x="24" y="60" class="sub">${plural(total)} in the last year · 7-day totals</text>
+<text x="24" y="60" class="sub">${plural(total, "contribution")} in the last year · 7-day totals</text>
 ${grid.join("\n")}
 ${months.join("\n")}
 <path d="${area}" fill="${c.series}" fill-opacity="0.1"/>
