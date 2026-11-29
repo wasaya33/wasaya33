@@ -1,0 +1,45 @@
+name: Update contribution graph
+
+on:
+  schedule:
+    # 19:23 UTC = 00:23 in Pakistan. Off the hour, when GitHub's queue is quieter.
+    - cron: "23 19 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/contribution-graph.mjs
+      - .github/workflows/contribution-graph.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graph
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Draw the graph
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GRAPH_USER: ${{ github.repository_owner }}
+        run: node .github/scripts/contribution-graph.mjs
+
+      - name: Commit the graph if it changed
+        run: |
+          git add assets/contribution-graph.svg
+          if git diff --cached --quiet; then
+            echo "Graph is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update contribution graph"
+          git push
