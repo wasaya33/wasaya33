@@ -6,8 +6,10 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { fmt, github, isCount, login, plural } from "./shared.mjs";
 import { card, cardWidth, n, palette, views } from "./theme.mjs";
 
-const WEEKS = 52;
-const DAY = 86_400_000;
+const DAYS = 31;
+
+const dayLabel = (time) =>
+  new Date(time).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
 async function fetchCalendar() {
   const { user } = await github(
@@ -15,7 +17,6 @@ async function fetchCalendar() {
       user(login: $login) {
         contributionsCollection {
           contributionCalendar {
-            totalContributions
             weeks { contributionDays { date contributionCount } }
           }
         }
@@ -30,26 +31,11 @@ async function fetchCalendar() {
     .map((d) => ({ time: Date.parse(`${d.date}T00:00:00Z`), count: d.contributionCount }))
     .sort((a, b) => a.time - b.time);
 
-  if (days.length < WEEKS * 7) throw new Error(`Only ${days.length} days returned`);
-  const valid = (d) => Number.isFinite(d.time) && isCount(d.count);
-  if (!days.every(valid) || !isCount(calendar.totalContributions)) {
+  if (days.length < DAYS) throw new Error(`Only ${days.length} days returned`);
+  if (!days.every((d) => Number.isFinite(d.time) && isCount(d.count))) {
     throw new Error("Unexpected contribution data");
   }
-  return { total: calendar.totalContributions, days };
-}
-
-// Complete 7-day blocks counted back from the latest day. Calendar weeks would
-// end on a partial week and draw a drop that isn't real.
-function toWeeks(days) {
-  const recent = days.slice(-WEEKS * 7);
-  return Array.from({ length: WEEKS }, (_, i) => {
-    const block = recent.slice(i * 7, i * 7 + 7);
-    return {
-      start: block[0].time,
-      time: block.at(-1).time,
-      count: block.reduce((sum, d) => sum + d.count, 0),
-    };
-  });
+  return days.slice(-DAYS);
 }
 
 // Smallest round step that covers `max` in at most four intervals.
@@ -85,14 +71,14 @@ function smoothPath(points) {
   }, `M${points[0].x},${points[0].y}`);
 }
 
-function render({ total, days }, compact) {
-  const weeks = toWeeks(days);
+function render(days, compact) {
+  const total = days.reduce((sum, d) => sum + d.count, 0);
   const width = cardWidth(compact);
   const height = compact ? 326 : 348;
 
-  const peakIndex = weeks.reduce((best, w, i) => (w.count > weeks[best].count ? i : best), 0);
-  const peak = weeks[peakIndex];
-  const last = weeks.at(-1);
+  const peakIndex = days.reduce((best, d, i) => (d.count > days[best].count ? i : best), 0);
+  const peak = days[peakIndex];
+  const last = days.at(-1);
   // Keep the peak below the top of the plot to leave room for its label.
   const reach = Math.max(peak.count * 1.2, 4);
   const step = tickStep(reach);
@@ -103,9 +89,9 @@ function render({ total, days }, compact) {
   const latestSpace = 34 + 12 * fmt(last.count).length;
   const plot = compact
     ? { left: Math.max(44, axisSpace), right: width - Math.max(62, latestSpace), top: 106, bottom: height - 46 }
-    : { left: Math.max(58, axisSpace), right: width - Math.max(94, latestSpace), top: 104, bottom: height - 48 };
+    : { left: Math.max(58, axisSpace), right: width - Math.max(78, latestSpace), top: 104, bottom: height - 48 };
 
-  const start = weeks[0].time;
+  const start = days[0].time;
   const end = last.time;
   const x = (t) => n(plot.left + ((t - start) / (end - start)) * (plot.right - plot.left));
   const y = (v) => n(plot.bottom - (v / yMax) * (plot.bottom - plot.top));
@@ -119,29 +105,27 @@ function render({ total, days }, compact) {
     );
   }
 
-  const first = new Date(start);
-  for (let m = 1; m <= 12; m++) {
-    const date = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + m, 1));
-    if (date.getTime() > end - 4 * DAY) break;
-    // Compact labels are every other month, and always include January.
-    if (compact && date.getUTCMonth() % 2 === 1) continue;
-    const name = date.toLocaleString("en-US", { month: "short", timeZone: "UTC" });
-    const label = date.getUTCMonth() === 0 ? `${name} ${date.getUTCFullYear()}` : name;
-    const at = x(date.getTime());
+  // Every day has its number. The compact card only has room for every other
+  // one, counted back from the latest day.
+  days.forEach(({ time }, i) => {
+    if (compact && (days.length - 1 - i) % 2 === 1) return;
+    const at = x(time);
     grid.push(
       `<path d="M${at} ${plot.top}V${plot.bottom}" stroke="${palette.icon}" stroke-opacity="0.05"/>`,
       `<path d="M${at} ${plot.bottom}v5" stroke="${palette.icon}" stroke-opacity="0.35"/>`,
-      `<text x="${at}" y="${plot.bottom + 23}" text-anchor="middle" class="axis">${label}</text>`,
+      `<text x="${at}" y="${plot.bottom + 23}" text-anchor="middle" class="axis day">${new Date(time).getUTCDate()}</text>`,
     );
-  }
+  });
 
-  const points = weeks.map((w) => ({ x: x(w.time), y: y(w.count) }));
+  const points = days.map((d) => ({ x: x(d.time), y: y(d.count) }));
   const line = smoothPath(points);
   const area = `${line}L${plot.right},${plot.bottom}L${plot.left},${plot.bottom}Z`;
   const stroke = (size) =>
     `<path d="${line}" fill="none" stroke="url(#line)" stroke-width="${size}" stroke-linejoin="round" stroke-linecap="round"/>`;
 
-  const marks = [];
+  const marks = points.map(
+    (p) => `<circle cx="${p.x}" cy="${p.y}" r="${compact ? 2 : 3}" fill="#fff" stroke="${palette.violet}" stroke-width="1.5"/>`,
+  );
   const hasPeak = peak.count > 0;
   if (hasPeak) {
     const [px, py] = [x(peak.time), y(peak.count)];
@@ -154,8 +138,6 @@ function render({ total, days }, compact) {
     const bottom = n(py - 20);
     const top = n(bottom - box.height);
     const boxLeft = n(center - half);
-    const day = (t) =>
-      new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
     marks.push(
       `<path d="M${px} ${py}V${plot.bottom}" stroke="url(#drop)" stroke-width="1.5"/>`,
@@ -167,11 +149,11 @@ function render({ total, days }, compact) {
       `<rect x="${boxLeft}" y="${top}" width="${box.width}" height="${box.height}" rx="12" fill="#1E1840"/>`,
       `<rect x="${n(boxLeft + 0.5)}" y="${n(top + 0.5)}" width="${box.width - 1}" height="${box.height - 1}" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.8"/>`,
       `<text x="${n(center)}" y="${n(top + 19)}" text-anchor="middle" class="strong">Peak ${fmt(peak.count)}</text>`,
-      `<text x="${n(center)}" y="${n(top + 35)}" text-anchor="middle" class="small">${day(peak.start)} – ${day(peak.time)}</text>`,
+      `<text x="${n(center)}" y="${n(top + 35)}" text-anchor="middle" class="small">${dayLabel(peak.time)}</text>`,
     );
   }
   const [lx, ly] = [x(last.time), y(last.count)];
-  if (!hasPeak || peakIndex !== weeks.length - 1) {
+  if (!hasPeak || peakIndex !== days.length - 1) {
     marks.push(
       `<circle cx="${lx}" cy="${ly}" r="11" fill="${palette.blue}" class="pulse"/>`,
       `<circle cx="${lx}" cy="${ly}" r="5" fill="${palette.blue}" stroke="${palette.base}" stroke-width="2"/>`,
@@ -179,7 +161,7 @@ function render({ total, days }, compact) {
   }
   marks.push(
     `<text x="${lx + 18}" y="${n(ly + 2)}" class="figure latest">${fmt(last.count)}</text>`,
-    `<text x="${lx + 18}" y="${n(ly + 17)}" class="small">${compact ? "7 days" : "last 7 days"}</text>`,
+    `<text x="${lx + 18}" y="${n(ly + 17)}" class="small">${dayLabel(last.time)}</text>`,
   );
 
   return card({
@@ -187,19 +169,19 @@ function render({ total, days }, compact) {
     height,
     iconName: "pulse",
     heading: "Contribution activity",
-    sub: "7-day totals, last 52 weeks",
+    sub: `Daily, ${dayLabel(start)} – ${dayLabel(end)}`,
     title: "GitHub contribution activity",
-    desc: `${plural(total, "contribution")} in the last year. The line shows 7-day totals: the peak was ${fmt(peak.count)} and the latest is ${fmt(last.count)}.`,
+    desc: `${plural(total, "contribution")} in the last ${DAYS} days. The line shows daily totals: the peak was ${fmt(peak.count)} on ${dayLabel(peak.time)}, and ${dayLabel(end)} has ${fmt(last.count)}.`,
     defs: [
       `<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="${plot.left}" y1="0" x2="${plot.right}" y2="0"><stop stop-color="${palette.purple}"/><stop offset="0.5" stop-color="${palette.indigo}"/><stop offset="1" stop-color="${palette.blue}"/></linearGradient>`,
       `<linearGradient id="area" gradientUnits="userSpaceOnUse" x1="0" y1="${y(peak.count)}" x2="0" y2="${plot.bottom}"><stop stop-color="${palette.violet}" stop-opacity="0.6"/><stop offset="0.6" stop-color="#6366F1" stop-opacity="0.36"/><stop offset="1" stop-color="#6366F1" stop-opacity="0.04"/></linearGradient>`,
       `<linearGradient id="gridLine" gradientUnits="userSpaceOnUse" x1="${plot.left}" y1="0" x2="${plot.right}" y2="0"><stop stop-color="${palette.icon}" stop-opacity="0.16"/><stop offset="1" stop-color="${palette.icon}" stop-opacity="0.03"/></linearGradient>`,
       `<linearGradient id="drop" gradientUnits="userSpaceOnUse" x1="0" y1="${y(peak.count)}" x2="0" y2="${plot.bottom}"><stop stop-color="${palette.purple}" stop-opacity="0.9"/><stop offset="1" stop-color="${palette.purple}" stop-opacity="0"/></linearGradient>`,
-      `<style>.axis { font-size: 12px; fill: ${palette.muted}; font-variant-numeric: tabular-nums; } .latest { font-size: 20px; } .total { font-size: 30px; }</style>`,
+      `<style>.axis { font-size: 12px; fill: ${palette.muted}; font-variant-numeric: tabular-nums; } .day { font-size: ${compact ? 10 : 12}px; } .latest { font-size: 20px; } .total { font-size: 30px; }</style>`,
     ],
     body: [
       `<text x="${width - 20}" y="39" text-anchor="end" class="figure total accent">${fmt(total)}</text>`,
-      `<text x="${width - 20}" y="56" text-anchor="end" class="small">${compact ? "in the last year" : "contributions in the last year"}</text>`,
+      `<text x="${width - 20}" y="56" text-anchor="end" class="small">${compact ? `in the last ${DAYS} days` : `contributions in the last ${DAYS} days`}</text>`,
       ...grid,
       `<path d="${area}" fill="url(#area)"/>`,
       `<g filter="url(#bloom)" opacity="0.7">${stroke(7)}</g>`,
@@ -210,13 +192,13 @@ function render({ total, days }, compact) {
   });
 }
 
-const calendar = await fetchCalendar();
+const days = await fetchCalendar();
 const images = views.map(({ compact, suffix }) => [
   `assets/contribution-graph${suffix}.svg`,
-  render(calendar, compact),
+  render(days, compact),
 ]);
 await mkdir("assets", { recursive: true });
 for (const [path, svg] of images) {
   await writeFile(path, svg);
-  console.log(`Wrote ${path} (${calendar.total} contributions)`);
+  console.log(`Wrote ${path}`);
 }

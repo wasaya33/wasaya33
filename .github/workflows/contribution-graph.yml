@@ -2,8 +2,9 @@ name: Update profile cards
 
 on:
   schedule:
-    # 19:23 UTC = 00:23 in Pakistan. Off the hour, when GitHub's queue is quieter.
-    - cron: "23 19 * * *"
+    # Every hour, so the graph's latest day stays current. Off the hour, when
+    # GitHub's queue is quieter.
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
