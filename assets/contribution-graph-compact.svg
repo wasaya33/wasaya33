@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="459.8" viewBox="0 0 380 336" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contribution activity</title>
-<desc id="desc">114 contributions in the last 31 days. The line shows daily totals: the peak was 21 on Nov 20, and Dec 1 has 2.</desc>
+<desc id="desc">113 contributions in the last 31 days. The line shows daily totals: the peak was 21 on Nov 20, and Dec 2 has 0.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
 .heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -47,8 +47,8 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <rect x="20.5" y="18.5" width="35" height="35" rx="10.5" fill="none" stroke="url(#accent)" stroke-opacity="0.5"/>
 <g transform="translate(28.5 26.5) scale(0.7916666666666666)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></g>
 <text x="68" y="33" class="heading">Contribution activity</text>
-<text x="68" y="51" class="sub">Daily, Nov 1 – Dec 1</text>
-<text x="360" y="39" text-anchor="end" class="figure total accent">114</text>
+<text x="68" y="51" class="sub">Daily, Nov 2 – Dec 2</text>
+<text x="360" y="39" text-anchor="end" class="figure total accent">113</text>
 <text x="360" y="56" text-anchor="end" class="small">in the last 31 days</text>
 <path d="M44 280H318" stroke="#C4B5FD" stroke-opacity="0.28"/>
 <text x="30" y="284" text-anchor="end" class="axis">0</text>
@@ -60,128 +60,128 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <text x="30" y="110" text-anchor="end" class="axis">30</text>
 <path d="M44 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M44 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="44" y="303" text-anchor="middle" class="axis day">1</text>
+<text x="44" y="303" text-anchor="middle" class="axis day">2</text>
 <path d="M62.3 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M62.3 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="62.3" y="303" text-anchor="middle" class="axis day">3</text>
+<text x="62.3" y="303" text-anchor="middle" class="axis day">4</text>
 <path d="M80.5 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M80.5 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="80.5" y="303" text-anchor="middle" class="axis day">5</text>
+<text x="80.5" y="303" text-anchor="middle" class="axis day">6</text>
 <path d="M98.8 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M98.8 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="98.8" y="303" text-anchor="middle" class="axis day">7</text>
+<text x="98.8" y="303" text-anchor="middle" class="axis day">8</text>
 <path d="M117.1 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M117.1 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="117.1" y="303" text-anchor="middle" class="axis day">9</text>
+<text x="117.1" y="303" text-anchor="middle" class="axis day">10</text>
 <path d="M135.3 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M135.3 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="135.3" y="303" text-anchor="middle" class="axis day">11</text>
+<text x="135.3" y="303" text-anchor="middle" class="axis day">12</text>
 <path d="M153.6 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M153.6 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="153.6" y="303" text-anchor="middle" class="axis day">13</text>
+<text x="153.6" y="303" text-anchor="middle" class="axis day">14</text>
 <path d="M171.9 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M171.9 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="171.9" y="303" text-anchor="middle" class="axis day">15</text>
+<text x="171.9" y="303" text-anchor="middle" class="axis day">16</text>
 <path d="M190.1 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M190.1 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="190.1" y="303" text-anchor="middle" class="axis day">17</text>
+<text x="190.1" y="303" text-anchor="middle" class="axis day">18</text>
 <path d="M208.4 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M208.4 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="208.4" y="303" text-anchor="middle" class="axis day">19</text>
+<text x="208.4" y="303" text-anchor="middle" class="axis day">20</text>
 <path d="M226.7 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M226.7 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="226.7" y="303" text-anchor="middle" class="axis day">21</text>
+<text x="226.7" y="303" text-anchor="middle" class="axis day">22</text>
 <path d="M244.9 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M244.9 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="244.9" y="303" text-anchor="middle" class="axis day">23</text>
+<text x="244.9" y="303" text-anchor="middle" class="axis day">24</text>
 <path d="M263.2 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M263.2 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="263.2" y="303" text-anchor="middle" class="axis day">25</text>
+<text x="263.2" y="303" text-anchor="middle" class="axis day">26</text>
 <path d="M281.5 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M281.5 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="281.5" y="303" text-anchor="middle" class="axis day">27</text>
+<text x="281.5" y="303" text-anchor="middle" class="axis day">28</text>
 <path d="M299.7 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M299.7 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="299.7" y="303" text-anchor="middle" class="axis day">29</text>
+<text x="299.7" y="303" text-anchor="middle" class="axis day">30</text>
 <path d="M318 106V280" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M318 280v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="318" y="303" text-anchor="middle" class="axis day">1</text>
-<path d="M44,274.2C47,274.2 50.1,271.6 53.1,268.4C56.2,265.2 59.2,239.4 62.3,239.4C65.3,239.4 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,280 126.2,280C129.2,280 132.3,274.2 135.3,274.2C138.4,274.2 141.4,280 144.5,280C147.5,280 150.6,245.2 153.6,245.2C156.6,245.2 159.7,280 162.7,280C165.8,280 168.8,280 171.9,280C174.9,280 178,267.2 181,262.6C184,258 187.1,251 190.1,251C193.2,251 196.2,262.6 199.3,262.6C202.3,262.6 205.4,262.6 208.4,262.6C211.4,262.6 214.5,158.2 217.5,158.2C220.6,158.2 223.6,262.6 226.7,262.6C229.7,262.6 232.8,256.8 235.8,256.8C238.8,256.8 241.9,268.4 244.9,268.4C248,268.4 251,260.7 254.1,256.8C257.1,253 260.2,249.8 263.2,245.2C266.2,240.6 269.3,227.8 272.3,227.8C275.4,227.8 278.4,230.4 281.5,233.6C284.5,236.8 287.6,262.6 290.6,262.6C293.6,262.6 296.7,204.6 299.7,204.6C302.8,204.6 305.8,223 308.9,233.6C311.9,244.1 315,268.4 318,268.4L318,280L44,280Z" fill="url(#area)"/>
-<g filter="url(#bloom)" opacity="0.7"><path d="M44,274.2C47,274.2 50.1,271.6 53.1,268.4C56.2,265.2 59.2,239.4 62.3,239.4C65.3,239.4 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,280 126.2,280C129.2,280 132.3,274.2 135.3,274.2C138.4,274.2 141.4,280 144.5,280C147.5,280 150.6,245.2 153.6,245.2C156.6,245.2 159.7,280 162.7,280C165.8,280 168.8,280 171.9,280C174.9,280 178,267.2 181,262.6C184,258 187.1,251 190.1,251C193.2,251 196.2,262.6 199.3,262.6C202.3,262.6 205.4,262.6 208.4,262.6C211.4,262.6 214.5,158.2 217.5,158.2C220.6,158.2 223.6,262.6 226.7,262.6C229.7,262.6 232.8,256.8 235.8,256.8C238.8,256.8 241.9,268.4 244.9,268.4C248,268.4 251,260.7 254.1,256.8C257.1,253 260.2,249.8 263.2,245.2C266.2,240.6 269.3,227.8 272.3,227.8C275.4,227.8 278.4,230.4 281.5,233.6C284.5,236.8 287.6,262.6 290.6,262.6C293.6,262.6 296.7,204.6 299.7,204.6C302.8,204.6 305.8,223 308.9,233.6C311.9,244.1 315,268.4 318,268.4" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g>
-<g filter="url(#glow)" opacity="0.8"><path d="M44,274.2C47,274.2 50.1,271.6 53.1,268.4C56.2,265.2 59.2,239.4 62.3,239.4C65.3,239.4 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,280 126.2,280C129.2,280 132.3,274.2 135.3,274.2C138.4,274.2 141.4,280 144.5,280C147.5,280 150.6,245.2 153.6,245.2C156.6,245.2 159.7,280 162.7,280C165.8,280 168.8,280 171.9,280C174.9,280 178,267.2 181,262.6C184,258 187.1,251 190.1,251C193.2,251 196.2,262.6 199.3,262.6C202.3,262.6 205.4,262.6 208.4,262.6C211.4,262.6 214.5,158.2 217.5,158.2C220.6,158.2 223.6,262.6 226.7,262.6C229.7,262.6 232.8,256.8 235.8,256.8C238.8,256.8 241.9,268.4 244.9,268.4C248,268.4 251,260.7 254.1,256.8C257.1,253 260.2,249.8 263.2,245.2C266.2,240.6 269.3,227.8 272.3,227.8C275.4,227.8 278.4,230.4 281.5,233.6C284.5,236.8 287.6,262.6 290.6,262.6C293.6,262.6 296.7,204.6 299.7,204.6C302.8,204.6 305.8,223 308.9,233.6C311.9,244.1 315,268.4 318,268.4" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
-<path d="M44,274.2C47,274.2 50.1,271.6 53.1,268.4C56.2,265.2 59.2,239.4 62.3,239.4C65.3,239.4 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,280 126.2,280C129.2,280 132.3,274.2 135.3,274.2C138.4,274.2 141.4,280 144.5,280C147.5,280 150.6,245.2 153.6,245.2C156.6,245.2 159.7,280 162.7,280C165.8,280 168.8,280 171.9,280C174.9,280 178,267.2 181,262.6C184,258 187.1,251 190.1,251C193.2,251 196.2,262.6 199.3,262.6C202.3,262.6 205.4,262.6 208.4,262.6C211.4,262.6 214.5,158.2 217.5,158.2C220.6,158.2 223.6,262.6 226.7,262.6C229.7,262.6 232.8,256.8 235.8,256.8C238.8,256.8 241.9,268.4 244.9,268.4C248,268.4 251,260.7 254.1,256.8C257.1,253 260.2,249.8 263.2,245.2C266.2,240.6 269.3,227.8 272.3,227.8C275.4,227.8 278.4,230.4 281.5,233.6C284.5,236.8 287.6,262.6 290.6,262.6C293.6,262.6 296.7,204.6 299.7,204.6C302.8,204.6 305.8,223 308.9,233.6C311.9,244.1 315,268.4 318,268.4" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="44" cy="274.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="53.1" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="62.3" cy="239.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<text x="318" y="303" text-anchor="middle" class="axis day">2</text>
+<path d="M44,268.4C47,268.4 50.1,239.4 53.1,239.4C56.2,239.4 59.2,280 62.3,280C65.3,280 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,274.2 126.2,274.2C129.2,274.2 132.3,280 135.3,280C138.4,280 141.4,245.2 144.5,245.2C147.5,245.2 150.6,280 153.6,280C156.6,280 159.7,280 162.7,280C165.8,280 168.8,267.3 171.9,262.6C174.9,258 178,251 181,251C184,251 187.1,262.6 190.1,262.6C193.2,262.6 196.2,262.6 199.3,262.6C202.3,262.6 205.4,158.2 208.4,158.2C211.4,158.2 214.5,262.6 217.5,262.6C220.6,262.6 223.6,256.8 226.7,256.8C229.7,256.8 232.8,268.4 235.8,268.4C238.8,268.4 241.9,260.6 244.9,256.8C248,252.9 251,249.9 254.1,245.2C257.1,240.6 260.2,227.8 263.2,227.8C266.2,227.8 269.3,230.4 272.3,233.6C275.4,236.8 278.4,262.6 281.5,262.6C284.5,262.6 287.6,204.6 290.6,204.6C293.6,204.6 296.7,223.1 299.7,233.6C302.8,244.2 305.8,262.6 308.9,268.4C311.9,274.2 315,280 318,280L318,280L44,280Z" fill="url(#area)"/>
+<g filter="url(#bloom)" opacity="0.7"><path d="M44,268.4C47,268.4 50.1,239.4 53.1,239.4C56.2,239.4 59.2,280 62.3,280C65.3,280 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,274.2 126.2,274.2C129.2,274.2 132.3,280 135.3,280C138.4,280 141.4,245.2 144.5,245.2C147.5,245.2 150.6,280 153.6,280C156.6,280 159.7,280 162.7,280C165.8,280 168.8,267.3 171.9,262.6C174.9,258 178,251 181,251C184,251 187.1,262.6 190.1,262.6C193.2,262.6 196.2,262.6 199.3,262.6C202.3,262.6 205.4,158.2 208.4,158.2C211.4,158.2 214.5,262.6 217.5,262.6C220.6,262.6 223.6,256.8 226.7,256.8C229.7,256.8 232.8,268.4 235.8,268.4C238.8,268.4 241.9,260.6 244.9,256.8C248,252.9 251,249.9 254.1,245.2C257.1,240.6 260.2,227.8 263.2,227.8C266.2,227.8 269.3,230.4 272.3,233.6C275.4,236.8 278.4,262.6 281.5,262.6C284.5,262.6 287.6,204.6 290.6,204.6C293.6,204.6 296.7,223.1 299.7,233.6C302.8,244.2 305.8,262.6 308.9,268.4C311.9,274.2 315,280 318,280" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g filter="url(#glow)" opacity="0.8"><path d="M44,268.4C47,268.4 50.1,239.4 53.1,239.4C56.2,239.4 59.2,280 62.3,280C65.3,280 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,274.2 126.2,274.2C129.2,274.2 132.3,280 135.3,280C138.4,280 141.4,245.2 144.5,245.2C147.5,245.2 150.6,280 153.6,280C156.6,280 159.7,280 162.7,280C165.8,280 168.8,267.3 171.9,262.6C174.9,258 178,251 181,251C184,251 187.1,262.6 190.1,262.6C193.2,262.6 196.2,262.6 199.3,262.6C202.3,262.6 205.4,158.2 208.4,158.2C211.4,158.2 214.5,262.6 217.5,262.6C220.6,262.6 223.6,256.8 226.7,256.8C229.7,256.8 232.8,268.4 235.8,268.4C238.8,268.4 241.9,260.6 244.9,256.8C248,252.9 251,249.9 254.1,245.2C257.1,240.6 260.2,227.8 263.2,227.8C266.2,227.8 269.3,230.4 272.3,233.6C275.4,236.8 278.4,262.6 281.5,262.6C284.5,262.6 287.6,204.6 290.6,204.6C293.6,204.6 296.7,223.1 299.7,233.6C302.8,244.2 305.8,262.6 308.9,268.4C311.9,274.2 315,280 318,280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M44,268.4C47,268.4 50.1,239.4 53.1,239.4C56.2,239.4 59.2,280 62.3,280C65.3,280 68.4,280 71.4,280C74.4,280 77.5,280 80.5,280C83.6,280 86.6,280 89.7,280C92.7,280 95.8,280 98.8,280C101.8,280 104.9,280 107.9,280C111,280 114,280 117.1,280C120.1,280 123.2,274.2 126.2,274.2C129.2,274.2 132.3,280 135.3,280C138.4,280 141.4,245.2 144.5,245.2C147.5,245.2 150.6,280 153.6,280C156.6,280 159.7,280 162.7,280C165.8,280 168.8,267.3 171.9,262.6C174.9,258 178,251 181,251C184,251 187.1,262.6 190.1,262.6C193.2,262.6 196.2,262.6 199.3,262.6C202.3,262.6 205.4,158.2 208.4,158.2C211.4,158.2 214.5,262.6 217.5,262.6C220.6,262.6 223.6,256.8 226.7,256.8C229.7,256.8 232.8,268.4 235.8,268.4C238.8,268.4 241.9,260.6 244.9,256.8C248,252.9 251,249.9 254.1,245.2C257.1,240.6 260.2,227.8 263.2,227.8C266.2,227.8 269.3,230.4 272.3,233.6C275.4,236.8 278.4,262.6 281.5,262.6C284.5,262.6 287.6,204.6 290.6,204.6C293.6,204.6 296.7,223.1 299.7,233.6C302.8,244.2 305.8,262.6 308.9,268.4C311.9,274.2 315,280 318,280" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="53.1" cy="239.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="62.3" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="71.4" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="80.5" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="89.7" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="98.8" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="107.9" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="117.1" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="126.2" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="135.3" cy="274.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="144.5" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="153.6" cy="245.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="126.2" cy="274.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="135.3" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="144.5" cy="245.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="153.6" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="162.7" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="171.9" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="181" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="190.1" cy="251" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="171.9" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="181" cy="251" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="190.1" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="199.3" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="208.4" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="217.5" cy="158.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="226.7" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="235.8" cy="256.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="244.9" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="254.1" cy="256.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="263.2" cy="245.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="272.3" cy="227.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="281.5" cy="233.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="290.6" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="299.7" cy="204.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="308.9" cy="233.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="318" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<path d="M217.5 158.2V280" stroke="url(#drop)" stroke-width="1.5"/>
-<circle cx="217.5" cy="158.2" r="16" fill="#8B5CF6" fill-opacity="0.6" filter="url(#glow)"/>
-<circle cx="217.5" cy="158.2" r="10" fill="#8B5CF6" fill-opacity="0.25" stroke="#C084FC" stroke-opacity="0.6"/>
-<circle cx="217.5" cy="158.2" r="5" fill="#fff" stroke="#8B5CF6" stroke-width="2.5"/>
-<rect x="159.5" y="94.2" width="116" height="44" rx="12" fill="#8B5CF6" fill-opacity="0.45" filter="url(#glow)"/>
-<path d="M210.5 137.2h14l-7 8z" fill="#1E1840"/>
-<rect x="159.5" y="94.2" width="116" height="44" rx="12" fill="#1E1840"/>
-<rect x="160" y="94.7" width="115" height="43" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.8"/>
-<text x="217.5" y="113.2" text-anchor="middle" class="strong">Peak 21</text>
-<text x="217.5" y="129.2" text-anchor="middle" class="small">Nov 20</text>
-<circle cx="318" cy="268.4" r="11" fill="#38BDF8" class="pulse"/>
-<circle cx="318" cy="268.4" r="5" fill="#38BDF8" stroke="#0C0B18" stroke-width="2"/>
-<text x="336" y="270.4" class="figure latest">2</text>
-<text x="336" y="285.4" class="small">Dec 1</text>
-<text x="44" y="268.2" text-anchor="middle" class="value">1</text>
-<text x="51.1" y="259.4" text-anchor="middle" class="value">2</text>
-<text x="62.3" y="233.4" text-anchor="middle" class="value">7</text>
+<circle cx="208.4" cy="158.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="217.5" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="226.7" cy="256.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="235.8" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="244.9" cy="256.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="254.1" cy="245.2" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="263.2" cy="227.8" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="272.3" cy="233.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="281.5" cy="262.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="290.6" cy="204.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="299.7" cy="233.6" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="308.9" cy="268.4" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="318" cy="280" r="2" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<path d="M208.4 158.2V280" stroke="url(#drop)" stroke-width="1.5"/>
+<circle cx="208.4" cy="158.2" r="16" fill="#8B5CF6" fill-opacity="0.6" filter="url(#glow)"/>
+<circle cx="208.4" cy="158.2" r="10" fill="#8B5CF6" fill-opacity="0.25" stroke="#C084FC" stroke-opacity="0.6"/>
+<circle cx="208.4" cy="158.2" r="5" fill="#fff" stroke="#8B5CF6" stroke-width="2.5"/>
+<rect x="150.4" y="94.2" width="116" height="44" rx="12" fill="#8B5CF6" fill-opacity="0.45" filter="url(#glow)"/>
+<path d="M201.4 137.2h14l-7 8z" fill="#1E1840"/>
+<rect x="150.4" y="94.2" width="116" height="44" rx="12" fill="#1E1840"/>
+<rect x="150.9" y="94.7" width="115" height="43" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.8"/>
+<text x="208.4" y="113.2" text-anchor="middle" class="strong">Peak 21</text>
+<text x="208.4" y="129.2" text-anchor="middle" class="small">Nov 20</text>
+<circle cx="318" cy="280" r="11" fill="#38BDF8" class="pulse"/>
+<circle cx="318" cy="280" r="5" fill="#38BDF8" stroke="#0C0B18" stroke-width="2"/>
+<text x="336" y="282" class="figure latest">0</text>
+<text x="336" y="297" class="small">Dec 2</text>
+<text x="42" y="262.4" text-anchor="middle" class="value">2</text>
+<text x="53.1" y="233.4" text-anchor="middle" class="value">7</text>
+<text x="64.3" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="73.4" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="82.5" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="91.7" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="100.8" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="109.9" y="274" text-anchor="middle" class="value muted">0</text>
 <text x="119.1" y="274" text-anchor="middle" class="value muted">0</text>
-<text x="128.2" y="274" text-anchor="middle" class="value muted">0</text>
-<text x="137.3" y="268.2" text-anchor="middle" class="value">1</text>
-<text x="146.5" y="274" text-anchor="middle" class="value muted">0</text>
-<text x="153.6" y="239.2" text-anchor="middle" class="value">6</text>
-<text x="164.7" y="274" text-anchor="middle" class="value muted">0</text>
-<text x="173.9" y="271" text-anchor="middle" class="value muted">0</text>
-<text x="179" y="256.6" text-anchor="middle" class="value">3</text>
-<text x="190.1" y="245" text-anchor="middle" class="value">5</text>
-<text x="199.3" y="256.6" text-anchor="middle" class="value">3</text>
-<text x="208.4" y="275.3" text-anchor="middle" class="value">3</text>
-<text x="226.7" y="275.3" text-anchor="middle" class="value">3</text>
-<text x="235.8" y="250.8" text-anchor="middle" class="value">4</text>
-<text x="244.9" y="262.4" text-anchor="middle" class="value">2</text>
-<text x="254.1" y="250.8" text-anchor="middle" class="value">4</text>
-<text x="261.2" y="239.2" text-anchor="middle" class="value">6</text>
-<text x="272.3" y="221.8" text-anchor="middle" class="value">9</text>
-<text x="281.5" y="227.6" text-anchor="middle" class="value">8</text>
-<text x="290.6" y="275.3" text-anchor="middle" class="value">3</text>
-<text x="299.7" y="198.6" text-anchor="middle" class="value">13</text>
-<text x="312.9" y="227.6" text-anchor="middle" class="value">8</text>
+<text x="128.2" y="268.2" text-anchor="middle" class="value">1</text>
+<text x="137.3" y="274" text-anchor="middle" class="value muted">0</text>
+<text x="144.5" y="239.2" text-anchor="middle" class="value">6</text>
+<text x="155.6" y="274" text-anchor="middle" class="value muted">0</text>
+<text x="164.7" y="271" text-anchor="middle" class="value muted">0</text>
+<text x="169.9" y="256.6" text-anchor="middle" class="value">3</text>
+<text x="181" y="245" text-anchor="middle" class="value">5</text>
+<text x="190.1" y="256.6" text-anchor="middle" class="value">3</text>
+<text x="199.3" y="275.3" text-anchor="middle" class="value">3</text>
+<text x="217.5" y="275.3" text-anchor="middle" class="value">3</text>
+<text x="226.7" y="250.8" text-anchor="middle" class="value">4</text>
+<text x="235.8" y="262.4" text-anchor="middle" class="value">2</text>
+<text x="244.9" y="250.8" text-anchor="middle" class="value">4</text>
+<text x="252.1" y="239.2" text-anchor="middle" class="value">6</text>
+<text x="263.2" y="221.8" text-anchor="middle" class="value">9</text>
+<text x="272.3" y="227.6" text-anchor="middle" class="value">8</text>
+<text x="281.5" y="275.3" text-anchor="middle" class="value">3</text>
+<text x="290.6" y="198.6" text-anchor="middle" class="value">13</text>
+<text x="303.7" y="227.6" text-anchor="middle" class="value">8</text>
+<text x="310.9" y="262.4" text-anchor="middle" class="value">2</text>
 </svg>
