@@ -47,10 +47,7 @@ const icons = {
   flame: `<path d="M12 3c.6 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.2 1-3.8 2.3-5 .2 1.7.9 2.8 2 3.2C10.1 8.8 10.3 5.5 12 3z"/>`,
   sparkle: `<path d="M12 3l2 6.5 6.5 2.5-6.5 2.5L12 21l-2-6.5L3.5 12 10 9.5z"/>`,
   trophy: `<path d="M8 4h8v6a4 4 0 0 1-8 0zM8 5.5H4.5V7A3.5 3.5 0 0 0 8 10.5M16 5.5h3.5V7a3.5 3.5 0 0 1-3.5 3.5M12 14v6M8.5 20h7"/>`,
-  star: `<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/>`,
   pull: `<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V10a3 3 0 0 0-3-3h-3M14.5 4.5L12 7l2.5 2.5"/>`,
-  issue: `<circle cx="12" cy="12" r="8.5"/><path stroke-width="3.5" d="M12 12h.01"/>`,
-  fork: `<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V9a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-.5M12 12v3.5"/>`,
 };
 
 export const icon = (name, x, y, size) =>

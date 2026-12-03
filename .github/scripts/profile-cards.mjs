@@ -19,10 +19,6 @@ async function fetchProfile() {
       user(login: $login) {
         createdAt
         followers { totalCount }
-        repositoriesContributedTo(
-          privacy: PUBLIC
-          contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]
-        ) { totalCount }
         contributionsCollection {
           contributionYears
           totalCommitContributions
@@ -46,7 +42,6 @@ async function fetchProfile() {
     reviews: activity.totalPullRequestReviewContributions,
     prs: data.prs.issueCount,
     issues: data.issues.issueCount,
-    contributedTo: user.repositoriesContributedTo.totalCount,
     followers: user.followers.totalCount,
     // Imported commits can be older than the account.
     firstYear: Math.min(new Date(user.createdAt).getUTCFullYear(), ...activity.contributionYears),
@@ -194,34 +189,26 @@ function streaks({ days, today }) {
 function statsCard(stats, compact) {
   const column = "left";
   const width = cardWidth(compact, column);
+  // Stars and issues aren't shown, but still count toward the grade.
   const rows = [
-    ["Stars earned", stats.stars],
     ["Commits (last year)", stats.commits],
     ["Pull requests", stats.prs],
-    ["Issues", stats.issues],
-    ["Contributed to (last year)", stats.contributedTo],
   ];
   const { score, level } = grade(stats);
-  const dial = { x: width - 86, y: 112 };
+  const dial = { x: width - 86, y: 136 };
 
-  const tile = { gap: 10, height: 46, top: 178 };
-  const tileWidth = (width - 40 - tile.gap) / 2;
-  const tiles = [
-    ["star", stats.stars, "Stars earned"],
-    ["pull", stats.prs, "Pull requests"],
-    ["issue", stats.issues, "Issues"],
-    ["fork", stats.contributedTo, "Contributed to (1 yr)"],
-  ].flatMap(([name, value, label], i) => {
-    const x = 20 + (i % 2) * (tileWidth + tile.gap);
-    const y = tile.top + Math.floor(i / 2) * (tile.height + tile.gap);
-    return [
-      `<rect x="${n(x)}" y="${y}" width="${n(tileWidth)}" height="${tile.height}" rx="12" fill="${palette.icon}" fill-opacity="0.06"/>`,
-      `<rect x="${n(x + 0.5)}" y="${y + 0.5}" width="${n(tileWidth - 1)}" height="${tile.height - 1}" rx="11.5" fill="none" stroke="${palette.icon}" stroke-opacity="0.14"/>`,
-      icon(name, x + 12, y + 14, 18),
-      `<text x="${n(x + 42)}" y="${y + 21}" class="figure count">${fmt(value)}</text>`,
-      `<text x="${n(x + 42)}" y="${y + 37}" class="small">${esc(label)}</text>`,
-    ];
-  });
+  const tile = { x: 20, y: 214, width: width - 40, height: 64 };
+  const box = { x: tile.x + 12, y: tile.y + 12, size: 40 };
+  const pullRequests = [
+    `<rect x="${tile.x}" y="${tile.y}" width="${tile.width}" height="${tile.height}" rx="14" fill="${palette.icon}" fill-opacity="0.06"/>`,
+    `<rect x="${tile.x + 0.5}" y="${tile.y + 0.5}" width="${tile.width - 1}" height="${tile.height - 1}" rx="13.5" fill="none" stroke="${palette.icon}" stroke-opacity="0.14"/>`,
+    `<rect x="${box.x}" y="${box.y}" width="${box.size}" height="${box.size}" rx="12" fill="url(#accent)" fill-opacity="0.16"/>`,
+    `<rect x="${box.x + 0.5}" y="${box.y + 0.5}" width="${box.size - 1}" height="${box.size - 1}" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.5"/>`,
+    icon("pull", box.x + 9, box.y + 9, 22),
+    `<text x="${box.x + box.size + 14}" y="${tile.y + 31}" class="figure count">${fmt(stats.prs)}</text>`,
+    `<text x="${box.x + box.size + 14}" y="${tile.y + 49}" class="sub">Pull requests</text>`,
+    `<text x="${tile.x + tile.width - 16}" y="${tile.y + 36}" text-anchor="end" class="small">Public, all time</text>`,
+  ];
 
   return card({
     compact,
@@ -232,17 +219,17 @@ function statsCard(stats, compact) {
     sub: `@${login}`,
     desc: `${rows.map(([label, value]) => `${label}: ${fmt(value)}`).join(". ")}. Grade: ${level}.`,
     defs: [
-      `<style>.hero { font-size: 58px; } .count { font-size: 17px; letter-spacing: -0.01em; } .grade { font-size: 32px; }</style>`,
+      `<style>.hero { font-size: 58px; } .count { font-size: 22px; letter-spacing: -0.01em; } .grade { font-size: 32px; }</style>`,
     ],
     body: [
-      `<text x="20" y="126" class="figure hero accent" filter="url(#glow)" opacity="0.55" aria-hidden="true">${fmt(stats.commits)}</text>`,
-      `<text x="20" y="126" class="figure hero accent">${fmt(stats.commits)}</text>`,
-      `<text x="21" y="151" class="muted">Commits in the last year</text>`,
+      `<text x="20" y="146" class="figure hero accent" filter="url(#glow)" opacity="0.55" aria-hidden="true">${fmt(stats.commits)}</text>`,
+      `<text x="20" y="146" class="figure hero accent">${fmt(stats.commits)}</text>`,
+      `<text x="21" y="171" class="muted">Commits in the last year</text>`,
       `<circle cx="${dial.x}" cy="${dial.y}" r="56" fill="none" stroke="${palette.icon}" stroke-opacity="0.3" stroke-dasharray="1 6.33"/>`,
       ...ring({ ...dial, r: 45, width: 9, value: score }),
       `<text x="${dial.x}" y="${dial.y + 7}" text-anchor="middle" class="figure grade">${level}</text>`,
       `<text x="${dial.x}" y="${dial.y + 24}" text-anchor="middle" class="small">Grade</text>`,
-      ...tiles,
+      ...pullRequests,
     ],
   });
 }
