@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="517.3" viewBox="0 0 380 378" role="img" aria-labelledby="title desc">
 <title id="title">Contribution streak</title>
-<desc id="desc">Total contributions: 733 (Since Jun 9, 2023). Current streak: 19 days (Nov 16 – Dec 4). Longest streak: 20 days (Nov 17 – Dec 6, 2025).</desc>
+<desc id="desc">Total contributions: 743 (Since Jun 9, 2023). Current streak: 19 days (Nov 16 – Dec 4). Longest streak: 20 days (Nov 17 – Dec 6, 2025).</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
 .heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -50,7 +50,7 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <circle cx="52" cy="124" r="30" fill="#8B5CF6" fill-opacity="0.1"/>
 <circle cx="52" cy="124" r="29.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.25"/>
 <g transform="translate(39 111) scale(1.0833333333333333)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6.5 6.5 2.5-6.5 2.5L12 21l-2-6.5L3.5 12 10 9.5z"/></g>
-<text x="98" y="120" class="figure days">733</text>
+<text x="98" y="120" class="figure days">743</text>
 <text x="98" y="143" class="strong label">Total contributions</text>
 <text x="98" y="161" class="sub">Since Jun 9, 2023</text>
 <ellipse cx="190" cy="218" rx="190" ry="59.5" fill="url(#violetAura)"/>
