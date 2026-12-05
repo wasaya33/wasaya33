@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="421.5" viewBox="0 0 380 308" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">Share of code in public repositories: TypeScript 51.1%, JavaScript 30.8%, C++ 8.6%, HTML 5.2%, CSS 3.5%, SCSS 0.8%.</desc>
+<desc id="desc">Share of code in public repositories: TypeScript 51.2%, JavaScript 30.8%, C++ 8.6%, HTML 5.2%, CSS 3.5%, SCSS 0.8%.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
 .heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -45,15 +45,15 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <text x="68" y="33" class="heading">Most used languages</text>
 <text x="68" y="51" class="sub">By code size in public repositories</text>
 <text x="20" y="86" class="strong">TypeScript</text>
-<text x="360" y="86" text-anchor="end" class="strong share">51.1%</text>
+<text x="360" y="86" text-anchor="end" class="strong share">51.2%</text>
 <rect x="20" y="94" height="8" rx="4" width="340" fill="#C4B5FD" fill-opacity="0.1"/>
-<rect x="20" y="94" height="8" rx="4" width="173.9" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
-<rect x="20" y="94" height="8" rx="4" width="173.9" fill="url(#accent)"/>
+<rect x="20" y="94" height="8" rx="4" width="174.1" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
+<rect x="20" y="94" height="8" rx="4" width="174.1" fill="url(#accent)"/>
 <text x="20" y="121" class="strong">JavaScript</text>
 <text x="360" y="121" text-anchor="end" class="strong share">30.8%</text>
 <rect x="20" y="129" height="8" rx="4" width="340" fill="#C4B5FD" fill-opacity="0.1"/>
-<rect x="20" y="129" height="8" rx="4" width="104.7" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
-<rect x="20" y="129" height="8" rx="4" width="104.7" fill="url(#accent)"/>
+<rect x="20" y="129" height="8" rx="4" width="104.6" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
+<rect x="20" y="129" height="8" rx="4" width="104.6" fill="url(#accent)"/>
 <text x="20" y="156" class="strong">C++</text>
 <text x="360" y="156" text-anchor="end" class="strong share">8.6%</text>
 <rect x="20" y="164" height="8" rx="4" width="340" fill="#C4B5FD" fill-opacity="0.1"/>
