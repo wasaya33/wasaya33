@@ -169,7 +169,8 @@ function streaks({ days, today }) {
   for (const { date, count } of days) {
     if (count > 0) {
       run = { start: run?.start ?? date, end: date, length: (run?.length ?? 0) + 1 };
-      if (run.length > (longest?.length ?? 0)) longest = run;
+      // On a tie, the more recent streak wins.
+      if (run.length >= (longest?.length ?? 0)) longest = run;
     } else if (date !== today) {
       // Today isn't over, so a 0 so far doesn't end the streak.
       run = null;
