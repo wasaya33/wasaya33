@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="412" height="308" viewBox="-8 0 412 308" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">Share of code in public repositories: TypeScript 51.4%, JavaScript 30.7%, C++ 8.5%, HTML 5.2%, CSS 3.4%, SCSS 0.8%.</desc>
+<desc id="desc">Share of code in public repositories: TypeScript 51.4%, JavaScript 30.6%, C++ 8.5%, HTML 5.2%, CSS 3.4%, SCSS 0.8%.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
 .heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -50,7 +50,7 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <rect x="20" y="94" height="8" rx="4" width="187" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
 <rect x="20" y="94" height="8" rx="4" width="187" fill="url(#accent)"/>
 <text x="20" y="121" class="strong">JavaScript</text>
-<text x="384" y="121" text-anchor="end" class="strong share">30.7%</text>
+<text x="384" y="121" text-anchor="end" class="strong share">30.6%</text>
 <rect x="20" y="129" height="8" rx="4" width="364" fill="#C4B5FD" fill-opacity="0.1"/>
 <rect x="20" y="129" height="8" rx="4" width="111.6" fill="url(#accent)" filter="url(#glow)" opacity="0.6"/>
 <rect x="20" y="129" height="8" rx="4" width="111.6" fill="url(#accent)"/>
