@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="824" height="358" viewBox="0 0 824 358" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contribution activity</title>
-<desc id="desc">127 contributions in the last 31 days. The line shows daily totals: the peak was 13 on Nov 29, and Dec 23 has 1.</desc>
+<desc id="desc">125 contributions in the last 31 days. The line shows daily totals: the peak was 13 on Nov 29, and Dec 24 has 0.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #F5F3FF; }
 .heading { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
@@ -47,8 +47,8 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <rect x="20.5" y="18.5" width="35" height="35" rx="10.5" fill="none" stroke="url(#accent)" stroke-opacity="0.5"/>
 <g transform="translate(28.5 26.5) scale(0.7916666666666666)" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></g>
 <text x="68" y="33" class="heading">Contribution activity</text>
-<text x="68" y="51" class="sub">Daily, Nov 23 – Dec 23</text>
-<text x="804" y="39" text-anchor="end" class="figure total accent">127</text>
+<text x="68" y="51" class="sub">Daily, Nov 24 – Dec 24</text>
+<text x="804" y="39" text-anchor="end" class="figure total accent">125</text>
 <text x="804" y="56" text-anchor="end" class="small">contributions in the last 31 days</text>
 <path d="M58 300H746" stroke="#C4B5FD" stroke-opacity="0.28"/>
 <text x="44" y="304" text-anchor="end" class="axis">0</text>
@@ -62,173 +62,173 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable
 <text x="44" y="108" text-anchor="end" class="axis">20</text>
 <path d="M58 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M58 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="58" y="323" text-anchor="middle" class="axis day">23</text>
+<text x="58" y="323" text-anchor="middle" class="axis day">24</text>
 <path d="M80.9 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M80.9 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="80.9" y="323" text-anchor="middle" class="axis day">24</text>
+<text x="80.9" y="323" text-anchor="middle" class="axis day">25</text>
 <path d="M103.9 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M103.9 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="103.9" y="323" text-anchor="middle" class="axis day">25</text>
+<text x="103.9" y="323" text-anchor="middle" class="axis day">26</text>
 <path d="M126.8 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M126.8 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="126.8" y="323" text-anchor="middle" class="axis day">26</text>
+<text x="126.8" y="323" text-anchor="middle" class="axis day">27</text>
 <path d="M149.7 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M149.7 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="149.7" y="323" text-anchor="middle" class="axis day">27</text>
+<text x="149.7" y="323" text-anchor="middle" class="axis day">28</text>
 <path d="M172.7 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M172.7 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="172.7" y="323" text-anchor="middle" class="axis day">28</text>
+<text x="172.7" y="323" text-anchor="middle" class="axis day">29</text>
 <path d="M195.6 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M195.6 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="195.6" y="323" text-anchor="middle" class="axis day">29</text>
+<text x="195.6" y="323" text-anchor="middle" class="axis day">30</text>
 <path d="M218.5 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M218.5 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="218.5" y="323" text-anchor="middle" class="axis day">30</text>
+<text x="218.5" y="323" text-anchor="middle" class="axis day">1</text>
 <path d="M241.5 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M241.5 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="241.5" y="323" text-anchor="middle" class="axis day">1</text>
+<text x="241.5" y="323" text-anchor="middle" class="axis day">2</text>
 <path d="M264.4 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M264.4 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="264.4" y="323" text-anchor="middle" class="axis day">2</text>
+<text x="264.4" y="323" text-anchor="middle" class="axis day">3</text>
 <path d="M287.3 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M287.3 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="287.3" y="323" text-anchor="middle" class="axis day">3</text>
+<text x="287.3" y="323" text-anchor="middle" class="axis day">4</text>
 <path d="M310.3 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M310.3 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="310.3" y="323" text-anchor="middle" class="axis day">4</text>
+<text x="310.3" y="323" text-anchor="middle" class="axis day">5</text>
 <path d="M333.2 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M333.2 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="333.2" y="323" text-anchor="middle" class="axis day">5</text>
+<text x="333.2" y="323" text-anchor="middle" class="axis day">6</text>
 <path d="M356.1 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M356.1 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="356.1" y="323" text-anchor="middle" class="axis day">6</text>
+<text x="356.1" y="323" text-anchor="middle" class="axis day">7</text>
 <path d="M379.1 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M379.1 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="379.1" y="323" text-anchor="middle" class="axis day">7</text>
+<text x="379.1" y="323" text-anchor="middle" class="axis day">8</text>
 <path d="M402 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M402 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="402" y="323" text-anchor="middle" class="axis day">8</text>
+<text x="402" y="323" text-anchor="middle" class="axis day">9</text>
 <path d="M424.9 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M424.9 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="424.9" y="323" text-anchor="middle" class="axis day">9</text>
+<text x="424.9" y="323" text-anchor="middle" class="axis day">10</text>
 <path d="M447.9 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M447.9 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="447.9" y="323" text-anchor="middle" class="axis day">10</text>
+<text x="447.9" y="323" text-anchor="middle" class="axis day">11</text>
 <path d="M470.8 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M470.8 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="470.8" y="323" text-anchor="middle" class="axis day">11</text>
+<text x="470.8" y="323" text-anchor="middle" class="axis day">12</text>
 <path d="M493.7 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M493.7 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="493.7" y="323" text-anchor="middle" class="axis day">12</text>
+<text x="493.7" y="323" text-anchor="middle" class="axis day">13</text>
 <path d="M516.7 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M516.7 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="516.7" y="323" text-anchor="middle" class="axis day">13</text>
+<text x="516.7" y="323" text-anchor="middle" class="axis day">14</text>
 <path d="M539.6 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M539.6 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="539.6" y="323" text-anchor="middle" class="axis day">14</text>
+<text x="539.6" y="323" text-anchor="middle" class="axis day">15</text>
 <path d="M562.5 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M562.5 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="562.5" y="323" text-anchor="middle" class="axis day">15</text>
+<text x="562.5" y="323" text-anchor="middle" class="axis day">16</text>
 <path d="M585.5 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M585.5 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="585.5" y="323" text-anchor="middle" class="axis day">16</text>
+<text x="585.5" y="323" text-anchor="middle" class="axis day">17</text>
 <path d="M608.4 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M608.4 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="608.4" y="323" text-anchor="middle" class="axis day">17</text>
+<text x="608.4" y="323" text-anchor="middle" class="axis day">18</text>
 <path d="M631.3 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M631.3 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="631.3" y="323" text-anchor="middle" class="axis day">18</text>
+<text x="631.3" y="323" text-anchor="middle" class="axis day">19</text>
 <path d="M654.3 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M654.3 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="654.3" y="323" text-anchor="middle" class="axis day">19</text>
+<text x="654.3" y="323" text-anchor="middle" class="axis day">20</text>
 <path d="M677.2 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M677.2 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="677.2" y="323" text-anchor="middle" class="axis day">20</text>
+<text x="677.2" y="323" text-anchor="middle" class="axis day">21</text>
 <path d="M700.1 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M700.1 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="700.1" y="323" text-anchor="middle" class="axis day">21</text>
+<text x="700.1" y="323" text-anchor="middle" class="axis day">22</text>
 <path d="M723.1 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M723.1 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="723.1" y="323" text-anchor="middle" class="axis day">22</text>
+<text x="723.1" y="323" text-anchor="middle" class="axis day">23</text>
 <path d="M746 104V300" stroke="#C4B5FD" stroke-opacity="0.05"/>
 <path d="M746 300v5" stroke="#C4B5FD" stroke-opacity="0.35"/>
-<text x="746" y="323" text-anchor="middle" class="axis day">23</text>
-<path d="M58,280.4C65.6,280.4 73.3,267.3 80.9,260.8C88.6,254.3 96.2,249.1 103.9,241.2C111.5,233.4 119.2,211.8 126.8,211.8C134.4,211.8 142.1,216.2 149.7,221.6C157.4,227.1 165,270.6 172.7,270.6C180.3,270.6 188,172.6 195.6,172.6C203.2,172.6 210.9,196.1 218.5,211.8C226.2,227.5 233.8,265 241.5,270.6C249.1,276.2 256.8,280.4 264.4,280.4C272,280.4 279.7,276.5 287.3,270.6C295,264.7 302.6,182.4 310.3,182.4C317.9,182.4 325.6,274.5 333.2,280.4C340.8,286.3 348.5,290.2 356.1,290.2C363.8,290.2 371.4,290.2 379.1,290.2C386.7,290.2 394.4,277.1 402,270.6C409.6,264.1 417.3,251 424.9,251C432.6,251 440.2,266.2 447.9,270.6C455.5,274.9 463.2,277.1 470.8,280.4C478.4,283.7 486.1,290.2 493.7,290.2C501.4,290.2 509,290.2 516.7,290.2C524.3,290.2 532,272 539.6,260.8C547.2,249.6 554.9,221.6 562.5,221.6C570.2,221.6 577.8,270.6 585.5,270.6C593.1,270.6 600.8,260.8 608.4,260.8C616,260.8 623.7,260.8 631.3,260.8C639,260.8 646.6,290.2 654.3,290.2C661.9,290.2 669.6,270.6 677.2,270.6C684.8,270.6 692.5,290.2 700.1,290.2C707.8,290.2 715.4,251 723.1,251C730.7,251 738.4,290.2 746,290.2L746,300L58,300Z" fill="url(#area)"/>
-<g filter="url(#bloom)" opacity="0.7"><path d="M58,280.4C65.6,280.4 73.3,267.3 80.9,260.8C88.6,254.3 96.2,249.1 103.9,241.2C111.5,233.4 119.2,211.8 126.8,211.8C134.4,211.8 142.1,216.2 149.7,221.6C157.4,227.1 165,270.6 172.7,270.6C180.3,270.6 188,172.6 195.6,172.6C203.2,172.6 210.9,196.1 218.5,211.8C226.2,227.5 233.8,265 241.5,270.6C249.1,276.2 256.8,280.4 264.4,280.4C272,280.4 279.7,276.5 287.3,270.6C295,264.7 302.6,182.4 310.3,182.4C317.9,182.4 325.6,274.5 333.2,280.4C340.8,286.3 348.5,290.2 356.1,290.2C363.8,290.2 371.4,290.2 379.1,290.2C386.7,290.2 394.4,277.1 402,270.6C409.6,264.1 417.3,251 424.9,251C432.6,251 440.2,266.2 447.9,270.6C455.5,274.9 463.2,277.1 470.8,280.4C478.4,283.7 486.1,290.2 493.7,290.2C501.4,290.2 509,290.2 516.7,290.2C524.3,290.2 532,272 539.6,260.8C547.2,249.6 554.9,221.6 562.5,221.6C570.2,221.6 577.8,270.6 585.5,270.6C593.1,270.6 600.8,260.8 608.4,260.8C616,260.8 623.7,260.8 631.3,260.8C639,260.8 646.6,290.2 654.3,290.2C661.9,290.2 669.6,270.6 677.2,270.6C684.8,270.6 692.5,290.2 700.1,290.2C707.8,290.2 715.4,251 723.1,251C730.7,251 738.4,290.2 746,290.2" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g>
-<g filter="url(#glow)" opacity="0.8"><path d="M58,280.4C65.6,280.4 73.3,267.3 80.9,260.8C88.6,254.3 96.2,249.1 103.9,241.2C111.5,233.4 119.2,211.8 126.8,211.8C134.4,211.8 142.1,216.2 149.7,221.6C157.4,227.1 165,270.6 172.7,270.6C180.3,270.6 188,172.6 195.6,172.6C203.2,172.6 210.9,196.1 218.5,211.8C226.2,227.5 233.8,265 241.5,270.6C249.1,276.2 256.8,280.4 264.4,280.4C272,280.4 279.7,276.5 287.3,270.6C295,264.7 302.6,182.4 310.3,182.4C317.9,182.4 325.6,274.5 333.2,280.4C340.8,286.3 348.5,290.2 356.1,290.2C363.8,290.2 371.4,290.2 379.1,290.2C386.7,290.2 394.4,277.1 402,270.6C409.6,264.1 417.3,251 424.9,251C432.6,251 440.2,266.2 447.9,270.6C455.5,274.9 463.2,277.1 470.8,280.4C478.4,283.7 486.1,290.2 493.7,290.2C501.4,290.2 509,290.2 516.7,290.2C524.3,290.2 532,272 539.6,260.8C547.2,249.6 554.9,221.6 562.5,221.6C570.2,221.6 577.8,270.6 585.5,270.6C593.1,270.6 600.8,260.8 608.4,260.8C616,260.8 623.7,260.8 631.3,260.8C639,260.8 646.6,290.2 654.3,290.2C661.9,290.2 669.6,270.6 677.2,270.6C684.8,270.6 692.5,290.2 700.1,290.2C707.8,290.2 715.4,251 723.1,251C730.7,251 738.4,290.2 746,290.2" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
-<path d="M58,280.4C65.6,280.4 73.3,267.3 80.9,260.8C88.6,254.3 96.2,249.1 103.9,241.2C111.5,233.4 119.2,211.8 126.8,211.8C134.4,211.8 142.1,216.2 149.7,221.6C157.4,227.1 165,270.6 172.7,270.6C180.3,270.6 188,172.6 195.6,172.6C203.2,172.6 210.9,196.1 218.5,211.8C226.2,227.5 233.8,265 241.5,270.6C249.1,276.2 256.8,280.4 264.4,280.4C272,280.4 279.7,276.5 287.3,270.6C295,264.7 302.6,182.4 310.3,182.4C317.9,182.4 325.6,274.5 333.2,280.4C340.8,286.3 348.5,290.2 356.1,290.2C363.8,290.2 371.4,290.2 379.1,290.2C386.7,290.2 394.4,277.1 402,270.6C409.6,264.1 417.3,251 424.9,251C432.6,251 440.2,266.2 447.9,270.6C455.5,274.9 463.2,277.1 470.8,280.4C478.4,283.7 486.1,290.2 493.7,290.2C501.4,290.2 509,290.2 516.7,290.2C524.3,290.2 532,272 539.6,260.8C547.2,249.6 554.9,221.6 562.5,221.6C570.2,221.6 577.8,270.6 585.5,270.6C593.1,270.6 600.8,260.8 608.4,260.8C616,260.8 623.7,260.8 631.3,260.8C639,260.8 646.6,290.2 654.3,290.2C661.9,290.2 669.6,270.6 677.2,270.6C684.8,270.6 692.5,290.2 700.1,290.2C707.8,290.2 715.4,251 723.1,251C730.7,251 738.4,290.2 746,290.2" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="58" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="80.9" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="103.9" cy="241.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="126.8" cy="211.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="149.7" cy="221.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="172.7" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="195.6" cy="172.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="218.5" cy="211.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="241.5" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="264.4" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="287.3" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="310.3" cy="182.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="333.2" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<text x="746" y="323" text-anchor="middle" class="axis day">24</text>
+<path d="M58,260.8C65.6,260.8 73.3,249 80.9,241.2C88.6,233.3 96.2,211.8 103.9,211.8C111.5,211.8 119.2,216.2 126.8,221.6C134.4,227 142.1,270.6 149.7,270.6C157.4,270.6 165,172.6 172.7,172.6C180.3,172.6 188,196.1 195.6,211.8C203.2,227.5 210.9,265 218.5,270.6C226.2,276.2 233.8,280.4 241.5,280.4C249.1,280.4 256.8,276.5 264.4,270.6C272,264.7 279.7,182.4 287.3,182.4C295,182.4 302.6,274.4 310.3,280.4C317.9,286.3 325.6,290.2 333.2,290.2C340.8,290.2 348.5,290.2 356.1,290.2C363.8,290.2 371.4,277.1 379.1,270.6C386.7,264.1 394.4,251 402,251C409.6,251 417.3,266.3 424.9,270.6C432.6,275 440.2,277.1 447.9,280.4C455.5,283.7 463.2,290.2 470.8,290.2C478.4,290.2 486.1,290.2 493.7,290.2C501.4,290.2 509,272 516.7,260.8C524.3,249.6 532,221.6 539.6,221.6C547.2,221.6 554.9,270.6 562.5,270.6C570.2,270.6 577.8,260.8 585.5,260.8C593.1,260.8 600.8,260.8 608.4,260.8C616,260.8 623.7,290.2 631.3,290.2C639,290.2 646.6,270.6 654.3,270.6C661.9,270.6 669.6,290.2 677.2,290.2C684.8,290.2 692.5,251 700.1,251C707.8,251 715.4,285 723.1,290.2C730.7,295.4 738.4,300 746,300L746,300L58,300Z" fill="url(#area)"/>
+<g filter="url(#bloom)" opacity="0.7"><path d="M58,260.8C65.6,260.8 73.3,249 80.9,241.2C88.6,233.3 96.2,211.8 103.9,211.8C111.5,211.8 119.2,216.2 126.8,221.6C134.4,227 142.1,270.6 149.7,270.6C157.4,270.6 165,172.6 172.7,172.6C180.3,172.6 188,196.1 195.6,211.8C203.2,227.5 210.9,265 218.5,270.6C226.2,276.2 233.8,280.4 241.5,280.4C249.1,280.4 256.8,276.5 264.4,270.6C272,264.7 279.7,182.4 287.3,182.4C295,182.4 302.6,274.4 310.3,280.4C317.9,286.3 325.6,290.2 333.2,290.2C340.8,290.2 348.5,290.2 356.1,290.2C363.8,290.2 371.4,277.1 379.1,270.6C386.7,264.1 394.4,251 402,251C409.6,251 417.3,266.3 424.9,270.6C432.6,275 440.2,277.1 447.9,280.4C455.5,283.7 463.2,290.2 470.8,290.2C478.4,290.2 486.1,290.2 493.7,290.2C501.4,290.2 509,272 516.7,260.8C524.3,249.6 532,221.6 539.6,221.6C547.2,221.6 554.9,270.6 562.5,270.6C570.2,270.6 577.8,260.8 585.5,260.8C593.1,260.8 600.8,260.8 608.4,260.8C616,260.8 623.7,290.2 631.3,290.2C639,290.2 646.6,270.6 654.3,270.6C661.9,270.6 669.6,290.2 677.2,290.2C684.8,290.2 692.5,251 700.1,251C707.8,251 715.4,285 723.1,290.2C730.7,295.4 738.4,300 746,300" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g filter="url(#glow)" opacity="0.8"><path d="M58,260.8C65.6,260.8 73.3,249 80.9,241.2C88.6,233.3 96.2,211.8 103.9,211.8C111.5,211.8 119.2,216.2 126.8,221.6C134.4,227 142.1,270.6 149.7,270.6C157.4,270.6 165,172.6 172.7,172.6C180.3,172.6 188,196.1 195.6,211.8C203.2,227.5 210.9,265 218.5,270.6C226.2,276.2 233.8,280.4 241.5,280.4C249.1,280.4 256.8,276.5 264.4,270.6C272,264.7 279.7,182.4 287.3,182.4C295,182.4 302.6,274.4 310.3,280.4C317.9,286.3 325.6,290.2 333.2,290.2C340.8,290.2 348.5,290.2 356.1,290.2C363.8,290.2 371.4,277.1 379.1,270.6C386.7,264.1 394.4,251 402,251C409.6,251 417.3,266.3 424.9,270.6C432.6,275 440.2,277.1 447.9,280.4C455.5,283.7 463.2,290.2 470.8,290.2C478.4,290.2 486.1,290.2 493.7,290.2C501.4,290.2 509,272 516.7,260.8C524.3,249.6 532,221.6 539.6,221.6C547.2,221.6 554.9,270.6 562.5,270.6C570.2,270.6 577.8,260.8 585.5,260.8C593.1,260.8 600.8,260.8 608.4,260.8C616,260.8 623.7,290.2 631.3,290.2C639,290.2 646.6,270.6 654.3,270.6C661.9,270.6 669.6,290.2 677.2,290.2C684.8,290.2 692.5,251 700.1,251C707.8,251 715.4,285 723.1,290.2C730.7,295.4 738.4,300 746,300" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M58,260.8C65.6,260.8 73.3,249 80.9,241.2C88.6,233.3 96.2,211.8 103.9,211.8C111.5,211.8 119.2,216.2 126.8,221.6C134.4,227 142.1,270.6 149.7,270.6C157.4,270.6 165,172.6 172.7,172.6C180.3,172.6 188,196.1 195.6,211.8C203.2,227.5 210.9,265 218.5,270.6C226.2,276.2 233.8,280.4 241.5,280.4C249.1,280.4 256.8,276.5 264.4,270.6C272,264.7 279.7,182.4 287.3,182.4C295,182.4 302.6,274.4 310.3,280.4C317.9,286.3 325.6,290.2 333.2,290.2C340.8,290.2 348.5,290.2 356.1,290.2C363.8,290.2 371.4,277.1 379.1,270.6C386.7,264.1 394.4,251 402,251C409.6,251 417.3,266.3 424.9,270.6C432.6,275 440.2,277.1 447.9,280.4C455.5,283.7 463.2,290.2 470.8,290.2C478.4,290.2 486.1,290.2 493.7,290.2C501.4,290.2 509,272 516.7,260.8C524.3,249.6 532,221.6 539.6,221.6C547.2,221.6 554.9,270.6 562.5,270.6C570.2,270.6 577.8,260.8 585.5,260.8C593.1,260.8 600.8,260.8 608.4,260.8C616,260.8 623.7,290.2 631.3,290.2C639,290.2 646.6,270.6 654.3,270.6C661.9,270.6 669.6,290.2 677.2,290.2C684.8,290.2 692.5,251 700.1,251C707.8,251 715.4,285 723.1,290.2C730.7,295.4 738.4,300 746,300" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="80.9" cy="241.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="103.9" cy="211.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="126.8" cy="221.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="149.7" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="172.7" cy="172.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="195.6" cy="211.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="218.5" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="241.5" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="264.4" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="287.3" cy="182.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="310.3" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="333.2" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="356.1" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="379.1" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="402" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="424.9" cy="251" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="447.9" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="470.8" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="379.1" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="402" cy="251" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="424.9" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="447.9" cy="280.4" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="470.8" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="493.7" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="516.7" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="539.6" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="562.5" cy="221.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="585.5" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="516.7" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="539.6" cy="221.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="562.5" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="585.5" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
 <circle cx="608.4" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="631.3" cy="260.8" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="654.3" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="677.2" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="700.1" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="723.1" cy="251" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<circle cx="746" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
-<path d="M195.6 172.6V300" stroke="url(#drop)" stroke-width="1.5"/>
-<circle cx="195.6" cy="172.6" r="16" fill="#8B5CF6" fill-opacity="0.6" filter="url(#glow)"/>
-<circle cx="195.6" cy="172.6" r="10" fill="#8B5CF6" fill-opacity="0.25" stroke="#C084FC" stroke-opacity="0.6"/>
-<circle cx="195.6" cy="172.6" r="5" fill="#fff" stroke="#8B5CF6" stroke-width="2.5"/>
-<rect x="137.6" y="108.6" width="116" height="44" rx="12" fill="#8B5CF6" fill-opacity="0.45" filter="url(#glow)"/>
-<path d="M188.6 151.6h14l-7 8z" fill="#1E1840"/>
-<rect x="137.6" y="108.6" width="116" height="44" rx="12" fill="#1E1840"/>
-<rect x="138.1" y="109.1" width="115" height="43" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.8"/>
-<text x="195.6" y="127.6" text-anchor="middle" class="strong">Peak 13</text>
-<text x="195.6" y="143.6" text-anchor="middle" class="small">Nov 29</text>
-<circle cx="746" cy="290.2" r="11" fill="#38BDF8" class="pulse"/>
-<circle cx="746" cy="290.2" r="5" fill="#38BDF8" stroke="#0C0B18" stroke-width="2"/>
-<text x="764" y="292.2" class="figure latest">1</text>
-<text x="764" y="307.2" class="small">Dec 23</text>
-<text x="58" y="273.4" text-anchor="middle" class="value">2</text>
-<text x="80.9" y="253.8" text-anchor="middle" class="value">4</text>
-<text x="103.9" y="234.2" text-anchor="middle" class="value">6</text>
-<text x="126.8" y="204.8" text-anchor="middle" class="value">9</text>
-<text x="149.7" y="214.6" text-anchor="middle" class="value">8</text>
-<text x="172.7" y="285.7" text-anchor="middle" class="value">3</text>
-<text x="220.5" y="204.8" text-anchor="middle" class="value">9</text>
-<text x="241.5" y="263.6" text-anchor="middle" class="value">3</text>
-<text x="264.4" y="273.4" text-anchor="middle" class="value">2</text>
-<text x="285.3" y="263.6" text-anchor="middle" class="value">3</text>
-<text x="310.3" y="175.4" text-anchor="middle" class="value">12</text>
-<text x="335.2" y="273.4" text-anchor="middle" class="value">2</text>
+<circle cx="631.3" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="654.3" cy="270.6" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="677.2" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="700.1" cy="251" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="723.1" cy="290.2" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<circle cx="746" cy="300" r="3" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+<path d="M172.7 172.6V300" stroke="url(#drop)" stroke-width="1.5"/>
+<circle cx="172.7" cy="172.6" r="16" fill="#8B5CF6" fill-opacity="0.6" filter="url(#glow)"/>
+<circle cx="172.7" cy="172.6" r="10" fill="#8B5CF6" fill-opacity="0.25" stroke="#C084FC" stroke-opacity="0.6"/>
+<circle cx="172.7" cy="172.6" r="5" fill="#fff" stroke="#8B5CF6" stroke-width="2.5"/>
+<rect x="114.7" y="108.6" width="116" height="44" rx="12" fill="#8B5CF6" fill-opacity="0.45" filter="url(#glow)"/>
+<path d="M165.7 151.6h14l-7 8z" fill="#1E1840"/>
+<rect x="114.7" y="108.6" width="116" height="44" rx="12" fill="#1E1840"/>
+<rect x="115.2" y="109.1" width="115" height="43" rx="11.5" fill="none" stroke="url(#accent)" stroke-opacity="0.8"/>
+<text x="172.7" y="127.6" text-anchor="middle" class="strong">Peak 13</text>
+<text x="172.7" y="143.6" text-anchor="middle" class="small">Nov 29</text>
+<circle cx="746" cy="300" r="11" fill="#38BDF8" class="pulse"/>
+<circle cx="746" cy="300" r="5" fill="#38BDF8" stroke="#0C0B18" stroke-width="2"/>
+<text x="764" y="302" class="figure latest">0</text>
+<text x="764" y="317" class="small">Dec 24</text>
+<text x="58" y="253.8" text-anchor="middle" class="value">4</text>
+<text x="80.9" y="234.2" text-anchor="middle" class="value">6</text>
+<text x="103.9" y="204.8" text-anchor="middle" class="value">9</text>
+<text x="126.8" y="214.6" text-anchor="middle" class="value">8</text>
+<text x="149.7" y="285.7" text-anchor="middle" class="value">3</text>
+<text x="197.6" y="204.8" text-anchor="middle" class="value">9</text>
+<text x="218.5" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="241.5" y="273.4" text-anchor="middle" class="value">2</text>
+<text x="262.4" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="287.3" y="175.4" text-anchor="middle" class="value">12</text>
+<text x="312.3" y="273.4" text-anchor="middle" class="value">2</text>
+<text x="333.2" y="283.2" text-anchor="middle" class="value">1</text>
 <text x="356.1" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="379.1" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="402" y="263.6" text-anchor="middle" class="value">3</text>
-<text x="424.9" y="244" text-anchor="middle" class="value">5</text>
-<text x="447.9" y="263.6" text-anchor="middle" class="value">3</text>
-<text x="470.8" y="273.4" text-anchor="middle" class="value">2</text>
+<text x="379.1" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="402" y="244" text-anchor="middle" class="value">5</text>
+<text x="424.9" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="447.9" y="273.4" text-anchor="middle" class="value">2</text>
+<text x="470.8" y="283.2" text-anchor="middle" class="value">1</text>
 <text x="493.7" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="516.7" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="537.6" y="253.8" text-anchor="middle" class="value">4</text>
-<text x="562.5" y="214.6" text-anchor="middle" class="value">8</text>
-<text x="585.5" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="514.7" y="253.8" text-anchor="middle" class="value">4</text>
+<text x="539.6" y="214.6" text-anchor="middle" class="value">8</text>
+<text x="562.5" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="585.5" y="253.8" text-anchor="middle" class="value">4</text>
 <text x="608.4" y="253.8" text-anchor="middle" class="value">4</text>
-<text x="631.3" y="253.8" text-anchor="middle" class="value">4</text>
-<text x="654.3" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="677.2" y="263.6" text-anchor="middle" class="value">3</text>
-<text x="700.1" y="283.2" text-anchor="middle" class="value">1</text>
-<text x="723.1" y="244" text-anchor="middle" class="value">5</text>
+<text x="631.3" y="283.2" text-anchor="middle" class="value">1</text>
+<text x="654.3" y="263.6" text-anchor="middle" class="value">3</text>
+<text x="677.2" y="283.2" text-anchor="middle" class="value">1</text>
+<text x="700.1" y="244" text-anchor="middle" class="value">5</text>
+<text x="723.1" y="283.2" text-anchor="middle" class="value">1</text>
 </svg>
